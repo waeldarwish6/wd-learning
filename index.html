@@ -1,0 +1,2076 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E7C66">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="WD Learning">
+<meta name="description" content="WD Learning — دفتر درجات المدرس: فصول وطلاب، درجات أسبوعية وشهرية وآخر ثلاثة أشهر، متوسطات محسوبة تلقائيًا، يعمل بدون إنترنت.">
+<title>WD Learning — دفتر درجات المدرس</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+/* ============ tokens ============ */
+:root{
+  --ink:#0B1D1A; --ink2:#41615A; --ink3:#6E8A83;
+  --bg:#F2F6F4; --card:#FFFFFF; --line:#DFE8E4; --line2:#EDF2F0;
+  --primary:#0E7C66; --primary-d:#0A5C4C; --primary-l:#E4F2EE; --primary-l2:#F1F9F6;
+  --gold:#B58B2A; --gold-l:#FBF3DE;
+  --red:#BE3A2C; --red-l:#FBECEA;
+  --amber:#A9761B; --amber-l:#FCF2DE;
+  --blue:#2F6E8C; --blue-l:#EAF2F7;
+  --r:16px; --r-s:12px; --r-l:22px;
+  --sh:0 1px 2px rgba(11,29,26,.05), 0 10px 28px -22px rgba(11,29,26,.5);
+  --sh-l:0 2px 6px rgba(11,29,26,.07), 0 24px 48px -28px rgba(11,29,26,.45);
+  --maxw:600px;
+  --font:-apple-system, BlinkMacSystemFont, "SF Arabic", "Segoe UI", "Noto Naskh Arabic", "Noto Kufi Arabic", Tahoma, "Geeza Pro", Arial, sans-serif;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
+html,body{margin:0; padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font); background:var(--bg); color:var(--ink);
+  font-size:15px; line-height:1.6; overscroll-behavior-y:none;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background:radial-gradient(120% 60% at 100% 0%, #E9F4F0 0%, rgba(242,246,244,0) 60%);
+}
+h1,h2,h3,h4,p{margin:0}
+button{font-family:inherit; font-size:inherit; color:inherit; cursor:pointer}
+input,select,textarea{font-family:inherit; font-size:16px; color:var(--ink)}
+a{color:var(--primary-d)}
+.num{font-variant-numeric:tabular-nums; font-feature-settings:"tnum" 1}
+
+/* ============ shell ============ */
+#app{position:relative; z-index:1; max-width:var(--maxw); margin:0 auto; min-height:100vh; display:flex; flex-direction:column; padding-bottom:env(safe-area-inset-bottom)}
+.topbar{
+  position:sticky; top:0; z-index:30; display:flex; align-items:center; gap:10px;
+  padding:calc(7px + env(safe-area-inset-top)) 12px 7px;
+  background:rgba(255,255,255,.88); backdrop-filter:saturate(180%) blur(14px); -webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex; align-items:center; gap:9px; min-width:0; flex:1}
+.brand .mark{width:34px; height:34px; border-radius:10px; flex:0 0 auto; box-shadow:0 4px 10px -4px rgba(14,124,102,.6)}
+.brand .t{min-width:0}
+.brand .name{font-size:17px; font-weight:800; letter-spacing:.2px; line-height:1.25; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.brand .sub{font-size:11.5px; color:var(--ink3); line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.mark-wrap{flex:0 0 auto; display:grid; place-items:center; background:#fff; border-radius:12px; padding:2px; min-width:40px}
+.mark-img{height:60px; width:auto; max-width:64px; object-fit:contain; display:block}
+.mark-wrap svg{width:38px; height:38px}
+.logo-tile{width:70px; height:70px; border-radius:15px; background:#fff; border:1px solid var(--line); display:grid; place-items:center; overflow:hidden; flex:0 0 auto}
+.logo-tile img{max-width:60px; max-height:60px; object-fit:contain}
+img.rep-logo{height:46px; width:auto; max-width:52px; border-radius:0; object-fit:contain}
+.lang-btn{width:auto; min-width:44px; padding:0 9px; font-size:12px; font-weight:800; letter-spacing:.3px; color:var(--primary-d); border-color:#CFE3DD; background:var(--primary-l2)}
+main{flex:1; padding:14px 14px 26px; display:block}
+.pad-b{height:8px}
+
+/* ============ buttons ============ */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  border:1px solid var(--line); background:var(--card); color:var(--ink);
+  border-radius:12px; padding:10px 14px; font-weight:700; font-size:14px; line-height:1.2;
+  transition:transform .06s ease, background .15s ease, box-shadow .15s ease;
+}
+.btn:active{transform:scale(.985)}
+.btn-primary{background:var(--primary); border-color:var(--primary); color:#fff; box-shadow:0 6px 16px -10px rgba(14,124,102,.9)}
+.btn-primary:active{background:var(--primary-d)}
+.btn-soft{background:var(--primary-l); border-color:transparent; color:var(--primary-d)}
+.btn-ghost{background:transparent; border-color:transparent; color:var(--primary-d)}
+.btn-danger{background:var(--red-l); border-color:transparent; color:var(--red)}
+.btn-block{display:flex; width:100%}
+.btn-lg{padding:13px 18px; font-size:15px; border-radius:14px}
+.btn-sm{padding:7px 10px; font-size:12.5px; border-radius:10px}
+.btn[disabled]{opacity:.5; pointer-events:none}
+.icon-btn{
+  width:38px; height:38px; flex:0 0 auto; display:grid; place-items:center;
+  border-radius:11px; border:1px solid var(--line); background:var(--card); padding:0;
+}
+.icon-btn:active{background:var(--line2)}
+.icon-btn.plain{border-color:transparent; background:transparent}
+svg{display:block}
+
+/* ============ cards / structure ============ */
+.card{background:var(--card); border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--sh)}
+.card-p{padding:14px}
+.card-h{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:13px 14px; border-bottom:1px solid var(--line2)}
+.card-h h2{font-size:14.5px; font-weight:800}
+.card-b{padding:14px}
+.muted{color:var(--ink3)}
+.small{font-size:12.5px}
+.tiny{font-size:11.5px}
+.stack>*+*{margin-top:12px}
+.stack-s>*+*{margin-top:8px}
+.row{display:flex; align-items:center; gap:10px}
+.row-between{display:flex; align-items:center; justify-content:space-between; gap:10px}
+.grow{flex:1; min-width:0}
+.center{text-align:center}
+.hide{display:none !important}
+.trunc{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.divider{height:1px; background:var(--line2); margin:12px 0}
+
+/* ============ home ============ */
+.hero{
+  position:relative; overflow:hidden; border-radius:var(--r-l); padding:18px;
+  background:linear-gradient(135deg,#0E7C66 0%, #0A5C4C 62%, #0A4A3E 100%); color:#fff;
+  box-shadow:0 18px 34px -24px rgba(10,92,76,.9);
+}
+.hero:after{content:""; position:absolute; width:220px; height:220px; border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(200,162,74,.55), rgba(200,162,74,0) 62%); top:-90px; left:-60px}
+.hero .h-t{font-size:19px; font-weight:800; letter-spacing:.2px}
+.hero .h-s{font-size:12.5px; color:rgba(255,255,255,.82); margin-top:2px}
+.hero .stats{display:flex; gap:10px; margin-top:15px; position:relative; z-index:1}
+.hero .stat{flex:1; background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.18); border-radius:13px; padding:9px 10px}
+.hero .stat b{display:block; font-size:19px; font-weight:800; line-height:1.2}
+.hero .stat span{font-size:11px; color:rgba(255,255,255,.8)}
+
+.class-card{display:block; width:100%; text-align:start; padding:13px 14px; background:var(--card);
+  border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--sh); transition:transform .07s ease}
+.class-card:active{transform:scale(.994)}
+.cc-top{display:flex; align-items:flex-start; gap:11px}
+.cc-ic{width:42px; height:42px; flex:0 0 auto; border-radius:12px; background:var(--primary-l); color:var(--primary-d);
+  display:grid; place-items:center; font-weight:800; font-size:15px}
+.cc-name{font-weight:800; font-size:15.5px; line-height:1.35}
+.cc-meta{font-size:12px; color:var(--ink3); margin-top:2px}
+.cc-foot{display:flex; align-items:center; gap:8px; margin-top:11px; padding-top:10px; border-top:1px solid var(--line2); font-size:12px; color:var(--ink2)}
+.cc-foot .dot{width:4px; height:4px; border-radius:50%; background:var(--line); flex:0 0 auto}
+
+/* ============ badges / pills ============ */
+.pill{display:inline-flex; align-items:center; gap:5px; padding:3px 9px; border-radius:999px; font-size:11.5px; font-weight:700; line-height:1.6; white-space:nowrap}
+.pill.g{background:var(--primary-l); color:var(--primary-d)}
+.pill.b{background:var(--blue-l); color:var(--blue)}
+.pill.a{background:var(--amber-l); color:var(--amber)}
+.pill.r{background:var(--red-l); color:var(--red)}
+.pill.n{background:var(--line2); color:var(--ink3)}
+.pill.gold{background:var(--gold-l); color:var(--gold)}
+/* the teacher's four bands: blue, green, yellow, red. These are the only colours a grade may take. */
+.pill.blue{background:#E7F0FB; color:#1D5FAB; box-shadow:inset 0 0 0 1px #CFE0F5}
+.pill.green{background:#E3F2EC; color:#0A6B4F; box-shadow:inset 0 0 0 1px #C8E4D8}
+.pill.yellow{background:#FCF4D6; color:#7A5C0A; box-shadow:inset 0 0 0 1px #EFDFA6}
+.pill.red{background:#FBEAE8; color:#B23327; box-shadow:inset 0 0 0 1px #F2D3CE}
+.pill{ -webkit-print-color-adjust:exact; print-color-adjust:exact}
+.soon{display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:999px; background:var(--gold-l); color:var(--gold); font-size:10.5px; font-weight:800}
+
+/* ============ segmented tabs ============ */
+.seg{display:flex; gap:4px; padding:4px; background:var(--line2); border-radius:13px; margin-bottom:13px}
+.seg button{flex:1; border:0; background:transparent; padding:9px 6px; border-radius:10px; font-weight:700; font-size:13px; color:var(--ink2)}
+.seg button[aria-selected="true"]{background:var(--card); color:var(--ink); box-shadow:0 1px 3px rgba(11,29,26,.12)}
+
+/* ============ lists ============ */
+.list{background:var(--card); border:1px solid var(--line); border-radius:var(--r); overflow:hidden; box-shadow:var(--sh)}
+.lrow{display:flex; align-items:center; gap:11px; padding:11px 13px; border-bottom:1px solid var(--line2)}
+.lrow:last-child{border-bottom:0}
+.lrow .idx{width:26px; height:26px; flex:0 0 auto; border-radius:8px; background:var(--line2); color:var(--ink2);
+  display:grid; place-items:center; font-size:11.5px; font-weight:800}
+.lrow .nm{font-weight:700; font-size:14.5px; line-height:1.4}
+.lrow .sub{font-size:11.5px; color:var(--ink3)}
+.lrow.tap:active{background:var(--primary-l2)}
+
+/* ============ forms ============ */
+.field{margin-top:12px}
+.field:first-child{margin-top:0}
+.field>label,.flabel{display:block; font-size:12.5px; font-weight:700; color:var(--ink2); margin-bottom:6px}
+.inp,.sel,.ta{
+  width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:12px; background:#FBFDFC;
+  outline:none; transition:border-color .15s, box-shadow .15s, background .15s;
+}
+.inp:focus,.sel:focus,.ta:focus{border-color:var(--primary); background:#fff; box-shadow:0 0 0 3px rgba(14,124,102,.13)}
+.ta{min-height:120px; resize:vertical; line-height:1.7}
+.sel{appearance:none; background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236E8A83' stroke-width='2.4' stroke-linecap='round'><path d='M6 9l6 6 6-6'/></svg>");
+  background-repeat:no-repeat; background-position:left 11px center; padding-left:34px}
+.grid2{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.hint{font-size:11.5px; color:var(--ink3); margin-top:6px; line-height:1.55}
+.err{font-size:12px; color:var(--red); margin-top:6px; font-weight:600}
+
+/* ============ sheet / modal ============ */
+#scrim{position:fixed; inset:0; background:rgba(8,26,22,.42); z-index:60; opacity:0; pointer-events:none; transition:opacity .18s}
+#scrim.on{opacity:1; pointer-events:auto}
+#sheet{
+  position:fixed; z-index:61; left:0; right:0; bottom:0; margin:0 auto; max-width:var(--maxw);
+  background:var(--card); border-radius:20px 20px 0 0; box-shadow:var(--sh-l);
+  transform:translateY(102%); transition:transform .24s cubic-bezier(.3,.9,.3,1);
+  max-height:88vh; display:flex; flex-direction:column;
+}
+#sheet.on{transform:translateY(0)}
+.sheet-h{display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 16px 10px; border-bottom:1px solid var(--line2)}
+.sheet-h h3{font-size:15.5px; font-weight:800}
+.sheet-b{padding:14px 16px; overflow:auto; -webkit-overflow-scrolling:touch}
+.sheet-f{padding:12px 16px calc(14px + env(safe-area-inset-bottom)); border-top:1px solid var(--line2); display:flex; gap:9px}
+.sheet-f .btn{flex:1}
+.grab{width:38px; height:4px; border-radius:99px; background:var(--line); margin:8px auto 0}
+
+/* ============ toast ============ */
+#toast{
+  position:fixed; z-index:80; bottom:calc(22px + env(safe-area-inset-bottom)); left:50%; transform:translate(-50%,14px);
+  background:#0B2A24; color:#fff; padding:11px 16px; border-radius:12px; font-size:13px; font-weight:600;
+  box-shadow:0 14px 30px -14px rgba(0,0,0,.6); opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; max-width:88vw; text-align:center
+}
+#toast.on{opacity:1; transform:translate(-50%,0)}
+
+/* ============ grade entry ============ */
+.entry-head{background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:13px 14px; box-shadow:var(--sh)}
+.eh-title{font-size:16px; font-weight:800; line-height:1.35}
+.eh-meta{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px}
+.entry-list{margin-top:12px; background:var(--card); border:1px solid var(--line); border-radius:var(--r); overflow:hidden; box-shadow:var(--sh)}
+.erow{display:flex; align-items:center; gap:10px; padding:8px 12px; border-bottom:1px solid var(--line2)}
+.erow:last-child{border-bottom:0}
+.erow .nm{font-size:14px; font-weight:700; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.erow .pct{width:46px; text-align:center; font-size:12px; font-weight:800}
+.erow .pct:not(.set){color:var(--ink3)}
+.erow .pct.set{font-weight:800}
+.mk{
+  width:78px; flex:0 0 auto; text-align:center; font-size:17px; font-weight:800; padding:9px 4px;
+  border:1.5px solid var(--line); border-radius:11px; background:#FBFDFC; outline:none;
+  font-variant-numeric:tabular-nums; transition:border-color .12s, box-shadow .12s, background .12s;
+}
+.mk:focus{border-color:var(--primary); background:#fff; box-shadow:0 0 0 3px rgba(14,124,102,.15)}
+.mk.filled{background:#F4F7F6; border-color:#C3D2CD}
+.mk.bad{border-color:var(--red); background:var(--red-l)}
+.entry-foot{position:sticky; bottom:0; z-index:20; margin-top:12px;
+  background:rgba(255,255,255,.94); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  border:1px solid var(--line); border-radius:14px; padding:9px 10px; display:flex; align-items:center; gap:8px; box-shadow:var(--sh)}
+.entry-foot .info{flex:1; font-size:11.5px; color:var(--ink2); line-height:1.4}
+.entry-foot .info b{font-size:13px; color:var(--ink)}
+
+/* ============ table ============ */
+.tbl-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:var(--r); border:1px solid var(--line); background:var(--card); box-shadow:var(--sh)}
+table.tbl{border-collapse:separate; border-spacing:0; width:100%; font-size:12.5px; min-width:100%}
+table.tbl th, table.tbl td{padding:9px 9px; text-align:center; border-bottom:1px solid var(--line2); white-space:nowrap}
+table.tbl th+th, table.tbl td+td{border-inline-start:1px solid var(--line2)}
+table.tbl th{background:#F7FAF9; font-size:10.5px; font-weight:800; color:var(--ink2); position:sticky; top:0; z-index:2}
+table.tbl th .mx{display:block; font-weight:600; font-size:9.5px; color:var(--ink3)}
+table.tbl td.nm{text-align:start; font-weight:700; position:sticky; inset-inline-start:0; background:var(--card); z-index:1;
+  box-shadow:1px 0 0 var(--line2) inset; max-width:130px; overflow:hidden; text-overflow:ellipsis}
+table.tbl tr:last-child td{border-bottom:0}
+table.tbl tbody tr:nth-child(even) td{background:#FCFDFD}
+table.tbl tbody tr:nth-child(even) td.nm{background:#FCFDFD}
+table.tbl .avg{font-weight:800}
+table.tbl tfoot td{background:#F4F9F7; font-weight:800; border-top:1px solid var(--line); border-bottom:0}
+table.tbl .cell{display:inline-block; min-width:34px; padding:3px 5px; border-radius:7px}
+table.tbl .cell.empty{color:#B9C8C3}
+.cell-edit{width:52px; text-align:center; font-size:13px; font-weight:800; padding:5px 3px; border:1px solid var(--primary); border-radius:8px; background:#fff; outline:none}
+
+/* ============ report ============ */
+.report{background:#fff; border:1px solid var(--line); border-radius:var(--r); box-shadow:var(--sh); overflow:hidden}
+.rep-h{padding:16px; border-bottom:1px solid var(--line2); display:flex; align-items:center; gap:12px}
+.rep-logo{width:40px; height:40px; border-radius:11px; flex:0 0 auto}
+.rep-t{font-size:15.5px; font-weight:800; line-height:1.3}
+.rep-s{font-size:11px; color:var(--ink3); line-height:1.4}
+.rep-s2{font-size:12.5px; color:var(--ink2); font-weight:700; line-height:1.45; margin-top:1px}
+.tbl-c th,.tbl-c td{padding:7px 6px; font-size:11.5px}
+.tbl-c .pill{padding:2px 6px; font-size:10px}
+.tbl-c td.nm{max-width:96px}
+.rep-body{padding:14px 16px}
+.rep-foot{padding:10px 16px 14px; font-size:10.5px; color:var(--ink3); border-top:1px dashed var(--line); display:flex; justify-content:space-between; gap:10px}
+.rep-sec{margin-top:16px}
+.rep-sec:first-child{margin-top:0}
+.rep-sec h4{font-size:12px; font-weight:800; color:var(--ink2); margin-bottom:8px; letter-spacing:.2px}
+.kpi{display:grid; grid-template-columns:repeat(auto-fit,minmax(96px,1fr)); gap:9px}
+.num-ltr{direction:ltr; unicode-bidi:isolate; display:inline-block}
+.kpi .k{border:1px solid var(--line); border-radius:12px; padding:10px 11px; background:#FCFDFD}
+.kpi .k .kl{font-size:10.5px; color:var(--ink3); font-weight:700}
+.kpi .k .kv{font-size:19px; font-weight:800; line-height:1.3; font-variant-numeric:tabular-nums}
+.kpi .k .km{font-size:10px; color:var(--ink3)}
+.big-avg{display:flex; align-items:center; gap:14px; padding:13px 14px; border-radius:14px; background:#F6F8F7; border:1px solid var(--line)}
+.big-avg .v{font-size:30px; font-weight:800; line-height:1; font-variant-numeric:tabular-nums}
+.big-avg .l{font-size:11.5px; color:var(--ink2); font-weight:700}
+.chart{padding-top:15px; margin-top:8px}
+.plot{position:relative; height:140px; display:flex; align-items:flex-end; gap:8px; margin-inline-start:24px; border-bottom:1px solid #C9D6D1}
+.gline{position:absolute; inset-inline:0; border-top:1px dashed #E4ECE8; z-index:0}
+.gline span{position:absolute; inset-inline-start:-22px; top:-6px; width:18px; text-align:end; font-size:8.5px; color:var(--ink3); font-weight:700}
+.bcol{flex:1; height:100%; display:flex; align-items:flex-end; justify-content:center; position:relative; z-index:1}
+.bar{width:100%; max-width:34px; border-radius:5px 5px 0 0; min-height:2px; position:relative; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+.bar .bv{position:absolute; inset-inline:0; bottom:100%; text-align:center; padding-bottom:2px; font-size:9.5px; font-weight:800; color:var(--ink2); white-space:nowrap}
+.blabels{display:flex; gap:8px; margin-inline-start:24px; margin-top:6px}
+.blabels span{flex:1; text-align:center; font-size:9.5px; color:var(--ink3); font-weight:700; line-height:1.3}
+.empty-state{text-align:center; padding:26px 16px}
+.empty-state .ic{width:52px; height:52px; border-radius:16px; background:var(--primary-l); color:var(--primary-d); display:grid; place-items:center; margin:0 auto 10px}
+.empty-state h3{font-size:14.5px; font-weight:800; margin-bottom:4px}
+.empty-state p{font-size:12.5px; color:var(--ink3); line-height:1.6}
+.soon-card{border:1px dashed #D8C79A; background:linear-gradient(180deg,#FFFDF7,#FFFBF1); border-radius:var(--r); padding:13px 14px}
+.soon-card h3{font-size:13.5px; font-weight:800; display:flex; align-items:center; gap:7px}
+.soon-card ul{margin:8px 0 0; padding-inline-start:18px; font-size:12px; color:var(--ink2); line-height:1.85}
+.soon-card li b{font-weight:800; color:var(--ink)}
+.soon-card p{margin-top:8px; font-size:11px; color:var(--ink3)}
+
+/* ============ misc ============ */
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.press:active{opacity:.75}
+.fab{position:fixed; z-index:40; bottom:calc(18px + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%);
+  max-width:calc(var(--maxw) - 28px); width:calc(100% - 28px); box-shadow:0 12px 26px -12px rgba(14,124,102,.85)}
+.mt6{margin-top:6px}.mt10{margin-top:10px}.mt14{margin-top:14px}.mt18{margin-top:18px}
+@media (min-width:640px){
+  main{padding:18px 18px 30px}
+  .hero{padding:22px}
+  .hero .h-t{font-size:21px}
+}
+/* left-to-right overrides */
+[dir="ltr"] .sel{background-position:right 11px center; padding-left:12px; padding-right:34px}
+[dir="ltr"] #backBtn svg{transform:rotate(180deg)}
+[dir="ltr"] .chev{transform:scaleX(-1)}
+[dir="ltr"] table.tbl td.nm{box-shadow:-1px 0 0 var(--line2) inset}
+@media (prefers-reduced-motion:reduce){*{transition:none !important; animation:none !important}}
+
+.bandc-blue{color:#1D5FAB}
+.bandc-green{color:#0A6B4F}
+.bandc-yellow{color:#8A6A12}
+.bandc-red{color:#B23327}
+.bar.blue{background:#1D5FAB}
+.bar.green{background:#0A6B4F}
+.bar.yellow{background:#C9A227}
+.bar.red{background:#B23327}
+.bar.none{background:#D9E3DF}
+
+/* ============ print ============ */
+@media print{
+  @page{size:A4; margin:12mm}
+  body{background:#fff !important; font-size:11pt}
+  body::before{display:none}
+  .topbar,.seg,.no-print,#toast,#scrim,#sheet,.fab,.entry-foot{display:none !important}
+  main{padding:0 !important}
+  #app{max-width:none}
+  .report{border:0; box-shadow:none; border-radius:0}
+  .rep-h{border-bottom:1.5px solid #000}
+  .kpi .k,.tbl-wrap{border-color:#bbb}
+  table.tbl{font-size:9.5pt}
+  table.tbl th{background:#eee !important; color:#000; position:static}
+  table.tbl td.nm{position:static; box-shadow:none}
+  table.tbl tbody tr:nth-child(even) td{background:#fff}
+  .big-avg{background:#fff; border:1px solid #000}
+  .big-avg .v{color:#000}
+  a{color:#000; text-decoration:none}
+  .page-break{page-break-before:always}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar no-print">
+    <button class="icon-btn plain" id="backBtn" type="button" aria-label="رجوع" hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="brand">
+      <span class="mark-wrap" id="brandLogo"></span>
+      <div class="t">
+        <div class="name">WD Learning</div>
+      </div>
+    </div>
+    <button class="icon-btn lang-btn" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+    <button class="icon-btn plain" id="menuBtn" type="button" aria-label="الإعدادات العامة">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="3.1"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.11A1.7 1.7 0 0 0 4.67 8.8a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1.03-1.56V3a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.11a1.7 1.7 0 0 0-1.49.97z"/></svg>
+    </button>
+  </header>
+  <main id="view" role="main"></main>
+</div>
+<div id="scrim"></div>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="grab"></div>
+  <div class="sheet-h"><h3 id="sheetTitle">—</h3>
+    <button class="icon-btn plain" id="sheetClose" type="button" aria-label="إغلاق">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="sheet-b" id="sheetBody"></div>
+  <div class="sheet-f" id="sheetFoot"></div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+"use strict";
+/* ==== PURE LOGIC START ==== */
+var APP_VERSION = 1;
+var STORE_KEY = "wd_learning_v1";
+var TYPES = ["weekly", "monthly", "term", "custom"];
+var WEIGHT_KEYS = ["weekly", "monthly", "term"];
+var TYPE_DEFAULT_MAX = { weekly: 10, monthly: 20, term: 50, custom: 20 };
+var DEFAULT_WEIGHTS = { weekly: 20, monthly: 30, term: 50 };
+/* bands carry a key only: the words live in the language layer */
+/* four bands, inclusive at the bottom: 85+ excellent, 65+ good, 50+ pass, below 50 fail */
+var BANDS = [
+  { min: 85, key: "excellent", cls: "blue" },
+  { min: 65, key: "good", cls: "green" },
+  { min: 50, key: "pass", cls: "yellow" },
+  { min: -1, key: "fail", cls: "red" }
+];
+
+function uid(prefix) {
+  return String(prefix || "id") + "-" + Math.random().toString(36).slice(2, 9) + Date.now().toString(36).slice(-4);
+}
+function num(x) {
+  if (x === null || x === undefined || x === "") return null;
+  var n = Number(x);
+  return isFinite(n) ? n : null;
+}
+function esc(s) {
+  return String(s === null || s === undefined ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+var AR_DIGITS = "٠١٢٣٤٥٦٧٨٩";
+var FA_DIGITS = "۰۱۲۳۴۵۶۷۸۹";
+function normalizeDigits(s) {
+  if (s === null || s === undefined) return "";
+  var out = "";
+  var str = String(s);
+  for (var i = 0; i < str.length; i++) {
+    var ch = str.charAt(i);
+    var a = AR_DIGITS.indexOf(ch);
+    if (a >= 0) { out += String(a); continue; }
+    var f = FA_DIGITS.indexOf(ch);
+    if (f >= 0) { out += String(f); continue; }
+    if (ch === "٫" || ch === "،" || ch === ",") { out += "."; continue; }
+    if (ch === "\u200f" || ch === "\u200e" || ch === "\u00a0") { continue; }
+    out += ch;
+  }
+  return out;
+}
+/* empty | ok | invalid  — never silently turns a blank into a zero */
+function parseMark(raw) {
+  var s = normalizeDigits(raw).trim();
+  if (s === "") return { state: "empty" };
+  if (!/^[0-9]+(\.[0-9]+)?$/.test(s)) return { state: "invalid" };
+  var v = parseFloat(s);
+  if (!isFinite(v)) return { state: "invalid" };
+  return { state: "ok", value: v };
+}
+function markIsValid(v, max) {
+  if (v === null || v === undefined || !isFinite(v) || v < 0) return false;
+  var m = num(max);
+  if (!m || m <= 0) return true;
+  return v <= m;
+}
+function pctOf(v, max) {
+  var m = num(max);
+  if (v === null || v === undefined || !m || m <= 0) return null;
+  return (v / m) * 100;
+}
+function getMark(cls, sid, cid) {
+  if (!cls || !cls.marks) return null;
+  var row = cls.marks[sid];
+  if (!row) return null;
+  var v = row[cid];
+  if (v === null || v === undefined || v === "") return null;
+  var n = num(v);
+  return n === null ? null : n;
+}
+function setMark(cls, sid, cid, value) {
+  if (!cls.marks) cls.marks = {};
+  if (!cls.marks[sid]) cls.marks[sid] = {};
+  if (value === null || value === undefined || value === "") { delete cls.marks[sid][cid]; }
+  else { cls.marks[sid][cid] = num(value); }
+  if (Object.keys(cls.marks[sid]).length === 0) delete cls.marks[sid];
+  return cls;
+}
+function columnsOf(cls, type) {
+  if (!cls || !cls.columns) return [];
+  return cls.columns.filter(function (c) { return c.type === type; });
+}
+function classById(state, id) {
+  if (!state || !state.classes) return null;
+  for (var i = 0; i < state.classes.length; i++) if (state.classes[i].id === id) return state.classes[i];
+  return null;
+}
+function studentById(cls, id) {
+  if (!cls) return null;
+  for (var i = 0; i < cls.students.length; i++) if (cls.students[i].id === id) return cls.students[i];
+  return null;
+}
+function columnById(cls, id) {
+  if (!cls) return null;
+  for (var i = 0; i < cls.columns.length; i++) if (cls.columns[i].id === id) return cls.columns[i];
+  return null;
+}
+
+/* average of one student inside one column type: percentages, so columns with
+   different maximums can be averaged honestly. Uniform maximums also give a raw mean. */
+function typeStats(cls, sid, type) {
+  var cols = columnsOf(cls, type);
+  var n = 0, sumPct = 0, sumRaw = 0, maxes = {}, invalid = 0;
+  for (var i = 0; i < cols.length; i++) {
+    var c = cols[i];
+    var v = getMark(cls, sid, c.id);
+    if (v === null) continue;
+    if (!markIsValid(v, c.max)) { invalid++; continue; }
+    sumPct += pctOf(v, c.max);
+    sumRaw += v;
+    maxes[num(c.max) || 0] = 1;
+    n++;
+  }
+  var keys = Object.keys(maxes);
+  var uniform = keys.length === 1;
+  return {
+    type: type, count: n, invalid: invalid, columns: cols.length,
+    pct: n ? sumPct / n : null,
+    raw: n ? sumRaw / n : null,
+    uniform: uniform, max: uniform ? Number(keys[0]) : null
+  };
+}
+/* overall = weighted mean of the type percentages that exist, weights renormalised
+   over the types actually present. All-zero weights fall back to an equal mean. */
+function overallStats(cls, sid) {
+  var parts = [], wsum = 0, acc = 0, t, s, w;
+  for (var i = 0; i < WEIGHT_KEYS.length; i++) {
+    t = WEIGHT_KEYS[i];
+    s = typeStats(cls, sid, t);
+    if (s.pct === null) continue;
+    w = cls.weights ? num(cls.weights[t]) : null;
+    if (w === null || w < 0) w = 0;
+    parts.push({ type: t, pct: s.pct, w: w });
+    wsum += w;
+    acc += s.pct * w;
+  }
+  if (!parts.length) return { pct: null, count: 0, parts: [], equal: false, weightsUsed: 0 };
+  if (wsum <= 0) {
+    var m = 0;
+    for (var j = 0; j < parts.length; j++) { m += parts[j].pct; parts[j].w = 1; }
+    return { pct: m / parts.length, count: parts.length, parts: parts, equal: true, weightsUsed: 0 };
+  }
+  return { pct: acc / wsum, count: parts.length, parts: parts, equal: false, weightsUsed: wsum };
+}
+function customStats(cls, sid) { return typeStats(cls, sid, "custom"); }
+function columnStats(cls, cid) {
+  var c = columnById(cls, cid);
+  if (!c) return { count: 0, avg: null, avgPct: null, invalid: 0, students: 0 };
+  var n = 0, s = 0, invalid = 0;
+  for (var i = 0; i < cls.students.length; i++) {
+    var v = getMark(cls, cls.students[i].id, c.id);
+    if (v === null) continue;
+    if (!markIsValid(v, c.max)) { invalid++; continue; }
+    s += v; n++;
+  }
+  return { count: n, avg: n ? s / n : null, avgPct: n ? pctOf(s / n, c.max) : null, invalid: invalid, students: cls.students.length };
+}
+function classOverall(cls) {
+  var n = 0, s = 0;
+  for (var i = 0; i < cls.students.length; i++) {
+    var o = overallStats(cls, cls.students[i].id);
+    if (o.pct === null) continue;
+    s += o.pct; n++;
+  }
+  return { count: n, avgPct: n ? s / n : null, students: cls.students.length };
+}
+function classTypeAverage(cls, type) {
+  var n = 0, s = 0;
+  for (var i = 0; i < cls.students.length; i++) {
+    var t = typeStats(cls, cls.students[i].id, type);
+    if (t.pct === null) continue;
+    s += t.pct; n++;
+  }
+  return { count: n, avgPct: n ? s / n : null };
+}
+function bandOf(p) {
+  if (p === null || p === undefined || !isFinite(p)) return { key: "none", cls: "n" };
+  for (var i = 0; i < BANDS.length; i++) if (p >= BANDS[i].min) return BANDS[i];
+  return BANDS[BANDS.length - 1];
+}
+function fmtNum(x, dp) {
+  if (x === null || x === undefined || !isFinite(x)) return "—";
+  var d = (dp === null || dp === undefined) ? 1 : dp;
+  var s = Number(x).toFixed(d);
+  if (s.indexOf(".") >= 0) s = s.replace(/0+$/, "").replace(/\.$/, "");
+  return s;
+}
+function fmtPct(x, dp) {
+  if (x === null || x === undefined || !isFinite(x)) return "—";
+  return fmtNum(x, (dp === null || dp === undefined) ? 1 : dp) + "%";
+}
+function roundTo(x, dp) {
+  if (x === null || x === undefined || !isFinite(x)) return null;
+  var f = Math.pow(10, dp || 0);
+  return Math.round(x * f) / f;
+}
+function countInvalid(cls) {
+  var n = 0;
+  for (var i = 0; i < cls.columns.length; i++) n += columnStats(cls, cls.columns[i].id).invalid;
+  return n;
+}
+
+function newClass(o) {
+  o = o || {};
+  return {
+    id: uid("c"), stage: String(o.stage || "").trim(), grade: String(o.grade || "").trim(),
+    name: String(o.name || "").trim(), createdAt: Date.now(),
+    weights: { weekly: DEFAULT_WEIGHTS.weekly, monthly: DEFAULT_WEIGHTS.monthly, term: DEFAULT_WEIGHTS.term },
+    columns: [], students: [], marks: {}
+  };
+}
+function newStudent(name) {
+  return { id: uid("s"), name: String(name || "").trim(), createdAt: Date.now() };
+}
+function newColumn(o) {
+  o = o || {};
+  var type = TYPES.indexOf(o.type) >= 0 ? o.type : "custom";
+  var max = num(o.max);
+  if (max === null || max <= 0) max = TYPE_DEFAULT_MAX[type];
+  return { id: uid("k"), type: type, title: String(o.title || "").trim(), max: max, date: String(o.date || "") };
+}
+function emptyState() {
+  return { version: APP_VERSION, school: { name: "Modern Science Language School", year: "", logo: null }, classes: [], lastSavedAt: null };
+}
+function classTitle(cls, unnamed) {
+  var bits = [];
+  if (cls.stage) bits.push(cls.stage);
+  if (cls.grade) bits.push(cls.grade);
+  var head = bits.join(" / ");
+  var nm = cls.name || unnamed || "";
+  return head ? head + " — " + nm : nm;
+}
+function normalizeState(raw) {
+  var out = emptyState();
+  if (!raw || typeof raw !== "object") return out;
+  if (raw.school && typeof raw.school === "object") {
+    out.school.name = String(raw.school.name || "");
+    out.school.year = String(raw.school.year || "");
+    out.school.logo = (typeof raw.school.logo === "string") ? raw.school.logo : null;
+  }
+  var classes = Array.isArray(raw.classes) ? raw.classes : [];
+  for (var i = 0; i < classes.length; i++) {
+    var c = classes[i];
+    if (!c || typeof c !== "object") continue;
+    var cls = {
+      id: String(c.id || uid("c")), stage: String(c.stage || ""), grade: String(c.grade || ""),
+      name: String(c.name || ""), createdAt: num(c.createdAt) || Date.now(),
+      weights: { weekly: DEFAULT_WEIGHTS.weekly, monthly: DEFAULT_WEIGHTS.monthly, term: DEFAULT_WEIGHTS.term },
+      columns: [], students: [], marks: {}
+    };
+    if (c.weights && typeof c.weights === "object") {
+      for (var w = 0; w < WEIGHT_KEYS.length; w++) {
+        var k = WEIGHT_KEYS[w], wv = num(c.weights[k]);
+        if (wv !== null && wv >= 0) cls.weights[k] = wv;
+      }
+    }
+    var cols = Array.isArray(c.columns) ? c.columns : [];
+    for (var j = 0; j < cols.length; j++) {
+      var col = cols[j];
+      if (!col || typeof col !== "object") continue;
+      cls.columns.push({
+        id: String(col.id || uid("k")),
+        type: TYPES.indexOf(col.type) >= 0 ? col.type : "custom",
+        title: String(col.title || "عمود"),
+        max: num(col.max) || TYPE_DEFAULT_MAX.custom,
+        date: String(col.date || "")
+      });
+    }
+    var studs = Array.isArray(c.students) ? c.students : [];
+    for (var s = 0; s < studs.length; s++) {
+      var st = studs[s];
+      if (st === null || st === undefined) continue;
+      if (typeof st === "string") { if (st.trim()) cls.students.push(newStudent(st)); continue; }
+      if (typeof st !== "object") continue;
+      var nm = String(st.name || "").trim();
+      if (!nm) continue;
+      cls.students.push({ id: String(st.id || uid("s")), name: nm, createdAt: num(st.createdAt) || Date.now() });
+    }
+    var marks = (c.marks && typeof c.marks === "object") ? c.marks : {};
+    for (var sid in marks) {
+      if (!Object.prototype.hasOwnProperty.call(marks, sid)) continue;
+      if (!cls.students.some(function (x) { return x.id === sid; })) continue;
+      var row = marks[sid] || {}, clean = {};
+      for (var cid in row) {
+        if (!Object.prototype.hasOwnProperty.call(row, cid)) continue;
+        var v = num(row[cid]);
+        if (v !== null) clean[cid] = v;
+      }
+      if (Object.keys(clean).length) cls.marks[sid] = clean;
+    }
+    out.classes.push(cls);
+  }
+  out.lastSavedAt = num(raw.lastSavedAt) || null;
+  return out;
+}
+function parseImport(text) {
+  var obj;
+  try { obj = JSON.parse(String(text)); } catch (e) { return { ok: false, errorKey: "imp.badJson" }; }
+  if (!obj || typeof obj !== "object") return { ok: false, errorKey: "imp.badShape" };
+  var classes = Array.isArray(obj.classes) ? obj.classes : (Array.isArray(obj) ? obj : null);
+  if (!classes) return { ok: false, errorKey: "imp.noClasses" };
+  var st = normalizeState(Array.isArray(obj) ? { classes: obj } : obj);
+  if (!st.classes.length) return { ok: false, errorKey: "imp.empty" };
+  var students = 0, marks = 0;
+  for (var i = 0; i < st.classes.length; i++) {
+    students += st.classes[i].students.length;
+    for (var sid in st.classes[i].marks) marks += Object.keys(st.classes[i].marks[sid]).length;
+  }
+  return { ok: true, state: st, classes: st.classes.length, students: students, marks: marks };
+}
+function csvCell(v) {
+  var s = (v === null || v === undefined) ? "" : String(v);
+  return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+function classCsv(cls, L) {
+  var head = ["#", L.student];
+  for (var i = 0; i < cls.columns.length; i++) head.push(cls.columns[i].title + " (" + L.maxOf + " " + cls.columns[i].max + ")");
+  head.push(L.weeklyAvg, L.monthlyAvg, L.termAvg, L.overallAvg, L.band);
+  var rows = [head];
+  for (var s = 0; s < cls.students.length; s++) {
+    var st = cls.students[s], row = [s + 1, st.name];
+    for (var c = 0; c < cls.columns.length; c++) {
+      var v = getMark(cls, st.id, cls.columns[c].id);
+      row.push(v === null ? "" : v);
+    }
+    var ow = typeStats(cls, st.id, "weekly"), om = typeStats(cls, st.id, "monthly"),
+      ot = typeStats(cls, st.id, "term"), oo = overallStats(cls, st.id);
+    row.push(fmtNum(ow.pct, 2), fmtNum(om.pct, 2), fmtNum(ot.pct, 2), fmtNum(oo.pct, 2), L.bandLabel(bandOf(oo.pct).key));
+    rows.push(row);
+  }
+  var lines = [];
+  for (var r = 0; r < rows.length; r++) lines.push(rows[r].map(csvCell).join(","));
+  return "\uFEFF" + lines.join("\r\n");
+}
+function bandDistribution(cls) {
+  var out = { excellent: 0, good: 0, pass: 0, fail: 0 };
+  for (var i = 0; i < cls.students.length; i++) {
+    var o = overallStats(cls, cls.students[i].id);
+    if (o.pct === null) continue;
+    out[bandOf(o.pct).key]++;
+  }
+  return out;
+}
+function studentShareText(cls, sid, L, schoolName) {
+  var st = studentById(cls, sid);
+  if (!st) return "";
+  var o = overallStats(cls, sid);
+  var lines = ["WD Learning — " + L.marksSheet];
+  if (schoolName) lines.push(schoolName);
+  lines.push(classTitle(cls, L.unnamed));
+  lines.push(L.student + ": " + st.name);
+  lines.push("");
+  var types = ["weekly", "monthly", "term", "custom"];
+  for (var i = 0; i < types.length; i++) {
+    var t = typeStats(cls, sid, types[i]);
+    if (t.pct === null) continue;
+    lines.push(L.typeName(types[i]) + ": " + fmtPct(t.pct));
+  }
+  lines.push(L.overall + ": " + fmtPct(o.pct) + " (" + L.bandLabel(bandOf(o.pct).key) + ")");
+  return lines.join("\n");
+}
+function classShareText(cls, L, schoolName) {
+  var co = classOverall(cls);
+  var lines = ["WD Learning — " + L.classReport];
+  if (schoolName) lines.push(schoolName);
+  lines.push(classTitle(cls, L.unnamed));
+  lines.push(L.students + ": " + cls.students.length);
+  lines.push(L.classAverage + ": " + fmtPct(co.avgPct) + " (" + L.bandLabel(bandOf(co.avgPct).key) + ")");
+  var dist = bandDistribution(cls);
+  lines.push(L.distribution + ": " + Object.keys(dist).map(function (k) { return L.bandLabel(k) + " " + dist[k]; }).join(" · "));
+  return lines.join("\n");
+}
+/* ==== PURE LOGIC END ==== */
+</script>
+<script>
+"use strict";
+/* ================= language layer ================= */
+var STR = {
+  ar: {
+    "app.tagline": "دفتر درجات المدرس",
+    "lang.switch": "EN",
+    "lang.aria": "Switch to English",
+    "home.title": "دفتر درجاتك",
+    "home.subtitle": "حدّد العام الدراسي من الإعدادات",
+    "home.classes": "الفصول",
+    "stat.class": "فصل",
+    "stat.students": "طالب",
+    "stat.avg": "متوسط عام",
+    "home.addClass": "إضافة فصل",
+    "home.emptyTitle": "ابدأ بفصل",
+    "home.emptyText": "اكتب المرحلة والصف واسم الفصل، وبعدها ضيف أسماء الطلاب مرة واحدة بلصق القائمة.",
+    "home.avg": "المتوسط",
+    "home.noStage": "بدون مرحلة",
+    "class.unnamed": "فصل بدون اسم",
+    "soon.title": "قادم في نسخة تالية",
+    "soon.badge": "قريبًا",
+    "soon.1": "تصوير ورقة الدرجات وقراءة الأسماء والدرجات منها.",
+    "soon.2": "تصحيح ورقة الامتحان من صورة، مع مراجعة قبل أي اعتماد.",
+    "soon.3": "تحضير الدرس من ملف أو صورة الدرس.",
+    "soon.note": "التلاتة محتاجين قراءة ذكية للصور، ولسه مش مضمونة على الخط العربي. مش هيظهروا هنا كشغالين قبل ما يتجربوا على أوراقك الحقيقية.",
+    "app.versionLine": "الإصدار ١",
+    "c.save": "حفظ", "c.cancel": "إلغاء", "c.delete": "حذف", "c.edit": "تعديل",
+    "c.close": "إغلاق", "c.add": "إضافة", "c.optional": "اختياري", "c.none": "بدون",
+    "c.saved": "محفوظ", "c.notSaved": "لسه متحفظش", "c.back": "رجوع",
+    "tab.students": "الطلاب", "tab.grades": "الدرجات", "tab.reports": "التقارير", "tab.settings": "الإعدادات",
+    "class.new": "فصل جديد", "class.edit": "تعديل الفصل",
+    "class.stage": "المرحلة", "class.grade": "الصف / السنة", "class.name": "اسم الفصل",
+    "class.gradePh": "مثال: الأول الثانوي", "class.namePh": "مثال: 1/3",
+    "class.hint": "الاسم بيظهر في التقارير، وتقدر تعدله في أي وقت.",
+    "set.title": "الإعدادات", "set.school": "اسم المدرسة", "set.schoolPh": "اسم المدرسة أو السنتر",
+    "set.year": "العام الدراسي", "set.yearPh": "2026 / 2027",
+    "set.backup": "النسخة الاحتياطية",
+    "set.backupHint": "بياناتك محفوظة على الجهاز ده لوحده. صدّر نسخة قبل ما تغيّر الموبايل أو تمسح بيانات المتصفح.",
+    "set.export": "تصدير نسخة", "set.import": "استيراد نسخة",
+    "set.logo": "شعار المدرسة",
+    "set.logoHint": "بيظهر في أعلى التطبيق وفي التقارير. تقدر تغيّره أو تشيله.",
+    "set.logoChange": "تغيير الشعار", "set.logoRemove": "إزالة", "set.logoRestore": "استعادة الشعار الأصلي",
+    "set.logoNone": "مفيش شعار",
+    "set.about": "عن التطبيق",
+    "set.aboutText": "WD Learning — دفتر درجات للمدرس، شغال بدون إنترنت وبيحفظ على الجهاز. المتوسطات بتتحسب لوحدها ومش بتتعدل بالإيد.",
+    "set.wipe": "حذف كل البيانات", "set.wipeHint": "مسح نهائي لكل الفصول والدرجات على الجهاز ده.",
+    "set.wipeConfirm": "هتتمسح كل الفصول والدرجات من على الجهاز نهائيًا. متأكد؟",
+    "toast.exported": "تم تنزيل نسخة احتياطية",
+    "toast.imported": "تم استيراد البيانات",
+    "toast.downloadFail": "التنزيل مش شغال على المتصفح ده",
+    "toast.saveFail": "تعذّر الحفظ على الجهاز. صدّر نسخة احتياطية فورًا.",
+    "toast.wiped": "تم مسح كل البيانات",
+    "toast.copied": "تم النسخ",
+    "toast.copyFail": "تعذّر النسخ",
+    "stu.add": "إضافة طالب", "stu.paste": "لصق قائمة أسماء",
+    "stu.emptyTitle": "مفيش طلاب لسه",
+    "stu.emptyText": "ضيف الأسماء واحد واحد، أو الصق قائمة كاملة مرة واحدة.",
+    "stu.rename": "تعديل الاسم", "stu.up": "تحريك لأعلى", "stu.down": "تحريك لأسفل",
+    "stu.remove": "حذف الطالب", "stu.sortAZ": "ترتيب أبجدي",
+    "stu.removeConfirm": "هيتحذف الطالب وكل درجاته. متأكد؟",
+    "stu.pasteTitle": "لصق قائمة أسماء",
+    "stu.pasteHint": "اسم في كل سطر. الأرقام أو الشرط اللي في أول السطر بتتشال لوحدها.",
+    "stu.pastePh": "أحمد محمد\nسارة علي\nمحمود حسن",
+    "stu.pasteBtn": "إضافة {n}",
+    "stu.noNames": "مفيش أسماء صالحة في النص ده",
+    "stu.newName": "اسم الطالب", "stu.newNamePh": "الاسم ثلاثي أو زي ما تحب",
+    "stu.count": "{n} طالب",
+    "stu.noMarks": "مفيش درجات",
+    "gr.add": "إضافة عمود", "gr.viewSheet": "عرض الجدول كامل",
+    "gr.emptyTitle": "مفيش أعمدة درجات",
+    "gr.emptyText": "ابدأ بعمود أعمال أسبوعية، وبعدها ضيف الشهري وآخر ثلاثة أشهر.",
+    "gr.entered": "تم إدخال {a} من {b}",
+    "gr.avg": "المتوسط {x}",
+    "gr.max": "من {n}",
+    "gr.invalid": "{n} درجة أعلى من الحد الأقصى",
+    "gr.newCol": "عمود جديد", "gr.editCol": "تعديل العمود",
+    "gr.type": "نوع العمود", "gr.title": "العنوان", "gr.titlePh": "مثال: الأسبوع الثالث",
+    "gr.maxLabel": "الحد الأقصى", "gr.date": "التاريخ",
+    "gr.deleteCol": "حذف العمود", "gr.deleteColConfirm": "هيتحذف العمود وكل درجاته. متأكد؟",
+    "gr.weights": "طريقة حساب المتوسط العام",
+    "en.title": "إدخال الدرجات", "en.autosave": "بيتحفظ لوحده",
+    "en.entered": "تم إدخال {a} من {b}",
+    "en.average": "متوسط العمود {x}",
+    "en.prev": "العمود السابق", "en.next": "العمود التالي",
+    "en.invalidWarn": "{n} درجة أعلى من الحد الأقصى ({m}) ومش محسوبة",
+    "en.noStudents": "ضيف طلاب الأول من تبويب الطلاب.",
+    "en.hint": "اكتب الدرجة واضغط Enter تنزل للطالب اللي بعده.",
+    "rp.classReport": "تقرير الفصل", "rp.studentReport": "تقرير طالب",
+    "rp.choose": "اختار الطالب", "rp.print": "طباعة / PDF", "rp.share": "مشاركة",
+    "rp.exportCsv": "تصدير Excel (CSV)",
+    "rp.hint": "التقرير بيتفتح على صفحة لوحده، تقدر تطبعها أو تحفظها PDF أو تبعتها واتساب.",
+    "rp.marksSheet": "كشف درجات",
+    "rp.student": "الطالب", "rp.date": "التاريخ", "rp.overall": "المتوسط العام",
+    "rp.classAverage": "متوسط الفصل", "rp.students": "عدد الطلاب",
+    "rp.distribution": "توزيع التقديرات", "rp.teacherSign": "توقيع المدرس",
+    "rp.generated": "اتعمل بـ WD Learning", "rp.noMarks": "مفيش درجات متسجلة لسه",
+    "rp.breakdown": "تفصيل المتوسطات", "rp.column": "العمود", "rp.mark": "الدرجة",
+    "rp.percent": "النسبة", "rp.page": "صفحة",
+    "cs.weights": "أوزان المتوسط العام",
+    "cs.weightsHint": "غيّرها لو تعليمات الوزارة اتغيرت. المتوسط بيتحسب على الأوزان دي، ولو نوع مش متسجل بيتوزع على الموجود.",
+    "cs.danger": "منطقة الخطر", "cs.deleteClass": "حذف الفصل",
+    "cs.deleteClassConfirm": "هيتحذف الفصل بكل طلابه ودرجاته. متأكد؟",
+    "cs.info": "بيانات الفصل",
+    "band.excellent": "ممتاز", "band.good": "جيد",
+    "band.pass": "مقبول", "band.fail": "راسب", "band.none": "—",
+    "type.weekly": "أعمال أسبوعية", "type.monthly": "اختبار شهري",
+    "type.term": "آخر ثلاثة أشهر", "type.custom": "عمود إضافي",
+    "col.student": "اسم الطالب", "col.maxOf": "من", "col.band": "التقدير",
+    "col.weeklyAvg": "المتوسط الأسبوعي %", "col.monthlyAvg": "المتوسط الشهري %",
+    "col.termAvg": "متوسط آخر ثلاثة أشهر %", "col.overallAvg": "المتوسط العام %",
+    "col.overall": "المتوسط", "col.weekly": "أسبوعي", "col.monthly": "شهري",
+    "col.term": "٣ شهور", "col.custom": "إضافي",
+    "imp.badJson": "الملف مش نسخة احتياطية صالحة (JSON غير مقروء).",
+    "imp.badShape": "محتوى الملف مش متوقع.",
+    "imp.noClasses": "مفيش فصول في الملف ده.",
+    "imp.empty": "الملف مفيهوش أي فصل فيه طلاب.",
+    "imp.ok": "تم الاستيراد: {c} فصل و{s} طالب.",
+    "imp.found": "الملف فيه {c} فصل و{s} طالب. تحب تضيفهم على اللي موجود، ولا تستبدل كل حاجة؟",
+    "imp.merge": "أضف على الموجود",
+    "imp.replace": "استبدل كل حاجة",
+    "months": "يناير,فبراير,مارس,أبريل,مايو,يونيو,يوليو,أغسطس,سبتمبر,أكتوبر,نوفمبر,ديسمبر"
+  },
+  en: {
+    "app.tagline": "Teacher gradebook",
+    "lang.switch": "عربي",
+    "lang.aria": "التبديل إلى العربية",
+    "home.title": "Your gradebook",
+    "home.subtitle": "Set your academic year in settings",
+    "home.classes": "Classes",
+    "stat.class": "classes",
+    "stat.students": "students",
+    "stat.avg": "overall average",
+    "home.addClass": "Add a class",
+    "home.emptyTitle": "Start with a class",
+    "home.emptyText": "Set the stage, year and class name, then paste your whole student list in one go.",
+    "home.avg": "Average",
+    "home.noStage": "No stage set",
+    "class.unnamed": "Unnamed class",
+    "soon.title": "Coming in a later version",
+    "soon.badge": "Soon",
+    "soon.1": "Photograph a grade sheet and read the names and marks off it.",
+    "soon.2": "Grade an exam paper from a photo, with a review step before anything is saved.",
+    "soon.3": "Prepare a lesson from a file or a photo of the lesson.",
+    "soon.note": "All three need reliable image reading, which is still not trustworthy on Arabic handwriting. None of them will show up here as working until they have been tested on your own papers.",
+    "app.versionLine": "Version 1",
+    "c.save": "Save", "c.cancel": "Cancel", "c.delete": "Delete", "c.edit": "Edit",
+    "c.close": "Close", "c.add": "Add", "c.optional": "optional", "c.none": "None",
+    "c.saved": "Saved", "c.notSaved": "Not saved yet", "c.back": "Back",
+    "tab.students": "Students", "tab.grades": "Marks", "tab.reports": "Reports", "tab.settings": "Settings",
+    "class.new": "New class", "class.edit": "Edit class",
+    "class.stage": "Stage", "class.grade": "Year / grade", "class.name": "Class name",
+    "class.gradePh": "e.g. Grade 10", "class.namePh": "e.g. 1/3",
+    "class.hint": "The name appears on reports. You can change it any time.",
+    "set.title": "Settings", "set.school": "School name", "set.schoolPh": "School or tutoring centre",
+    "set.year": "Academic year", "set.yearPh": "2026 / 2027",
+    "set.backup": "Backup",
+    "set.backupHint": "Your data lives on this device only. Export a copy before you change phones or clear your browser data.",
+    "set.export": "Export a copy", "set.import": "Import a copy",
+    "set.logo": "School logo",
+    "set.logoHint": "Shown at the top of the app and on reports. You can swap it or remove it.",
+    "set.logoChange": "Change logo", "set.logoRemove": "Remove", "set.logoRestore": "Restore the original",
+    "set.logoNone": "No logo",
+    "set.about": "About",
+    "set.aboutText": "WD Learning is a teacher's gradebook that runs offline and saves on the device. Averages are calculated for you and cannot be edited by hand.",
+    "set.wipe": "Delete all data", "set.wipeHint": "Permanently removes every class and mark on this device.",
+    "set.wipeConfirm": "Every class and mark on this device will be deleted for good. Are you sure?",
+    "toast.exported": "Backup downloaded",
+    "toast.imported": "Data imported",
+    "toast.downloadFail": "Downloading does not work in this browser",
+    "toast.saveFail": "Could not save on this device. Export a backup now.",
+    "toast.wiped": "All data deleted",
+    "toast.copied": "Copied",
+    "toast.copyFail": "Could not copy",
+    "stu.add": "Add student", "stu.paste": "Paste a list",
+    "stu.emptyTitle": "No students yet",
+    "stu.emptyText": "Add names one at a time, or paste the whole class list at once.",
+    "stu.rename": "Rename", "stu.up": "Move up", "stu.down": "Move down",
+    "stu.remove": "Remove student", "stu.sortAZ": "Sort A–Z",
+    "stu.removeConfirm": "This student and all their marks will be deleted. Are you sure?",
+    "stu.pasteTitle": "Paste a list of names",
+    "stu.pasteHint": "One name per line. Leading numbers or bullets are stripped automatically.",
+    "stu.pastePh": "Ahmed Mohamed\nSara Ali\nMahmoud Hassan",
+    "stu.pasteBtn": "Add {n}",
+    "stu.noNames": "No usable names in that text",
+    "stu.newName": "Student name", "stu.newNamePh": "Full name as you want it",
+    "stu.count": "{n} students",
+    "stu.noMarks": "No marks",
+    "gr.add": "Add column", "gr.viewSheet": "View the full sheet",
+    "gr.emptyTitle": "No mark columns yet",
+    "gr.emptyText": "Start with a weekly work column, then add the monthly and three-month ones.",
+    "gr.entered": "{a} of {b} entered",
+    "gr.avg": "Average {x}",
+    "gr.max": "out of {n}",
+    "gr.invalid": "{n} marks above the maximum",
+    "gr.newCol": "New column", "gr.editCol": "Edit column",
+    "gr.type": "Column type", "gr.title": "Title", "gr.titlePh": "e.g. Week 3",
+    "gr.maxLabel": "Maximum", "gr.date": "Date",
+    "gr.deleteCol": "Delete column", "gr.deleteColConfirm": "This column and its marks will be deleted. Are you sure?",
+    "gr.weights": "How the overall average is weighted",
+    "en.title": "Enter marks", "en.autosave": "Saves as you type",
+    "en.entered": "{a} of {b} entered",
+    "en.average": "Column average {x}",
+    "en.prev": "Previous column", "en.next": "Next column",
+    "en.invalidWarn": "{n} marks are above the maximum ({m}) and are not counted",
+    "en.noStudents": "Add students first, from the Students tab.",
+    "en.hint": "Type a mark and press Enter to drop to the next student.",
+    "rp.classReport": "Class report", "rp.studentReport": "Student report",
+    "rp.choose": "Choose student", "rp.print": "Print / PDF", "rp.share": "Share",
+    "rp.exportCsv": "Export to Excel (CSV)",
+    "rp.hint": "A report opens on its own page you can print, save as PDF, or send on WhatsApp.",
+    "rp.marksSheet": "Marks sheet",
+    "rp.student": "Student", "rp.date": "Date", "rp.overall": "Overall average",
+    "rp.classAverage": "Class average", "rp.students": "Students",
+    "rp.distribution": "Grade distribution", "rp.teacherSign": "Teacher signature",
+    "rp.generated": "Made with WD Learning", "rp.noMarks": "No marks entered yet",
+    "rp.breakdown": "Average breakdown", "rp.column": "Column", "rp.mark": "Mark",
+    "rp.percent": "Percent", "rp.page": "Page",
+    "cs.weights": "Overall average weights",
+    "cs.weightsHint": "Change these when the ministry rules change. The overall average uses these weights, and if a type has no marks its weight is shared across the others.",
+    "cs.danger": "Danger zone", "cs.deleteClass": "Delete class",
+    "cs.deleteClassConfirm": "This class, its students and their marks will be deleted. Are you sure?",
+    "cs.info": "Class details",
+    "band.excellent": "Excellent", "band.good": "Good",
+    "band.pass": "Pass", "band.fail": "Fail", "band.none": "—",
+    "type.weekly": "Weekly work", "type.monthly": "Monthly test",
+    "type.term": "Three-month exam", "type.custom": "Custom column",
+    "col.student": "Student", "col.maxOf": "max", "col.band": "Grade",
+    "col.weeklyAvg": "Weekly avg %", "col.monthlyAvg": "Monthly avg %",
+    "col.termAvg": "Three-month avg %", "col.overallAvg": "Overall avg %",
+    "col.overall": "Overall", "col.weekly": "Weekly", "col.monthly": "Monthly",
+    "col.term": "3-month", "col.custom": "Extra",
+    "imp.badJson": "That file is not a valid backup (unreadable JSON).",
+    "imp.badShape": "The file contents are not what was expected.",
+    "imp.noClasses": "There are no classes in that file.",
+    "imp.empty": "That file has no class with students in it.",
+    "imp.ok": "Imported {c} classes and {s} students.",
+    "imp.found": "That file holds {c} classes and {s} students. Add them to what you have, or replace everything?",
+    "imp.merge": "Add to what I have",
+    "imp.replace": "Replace everything",
+    "months": "January,February,March,April,May,June,July,August,September,October,November,December"
+  }
+};
+var lang = "ar";
+function t(k) {
+  var d = STR[lang] || STR.ar;
+  if (Object.prototype.hasOwnProperty.call(d, k)) return d[k];
+  if (Object.prototype.hasOwnProperty.call(STR.ar, k)) return STR.ar[k];
+  return k;
+}
+function fill(str, map) {
+  var out = String(str);
+  for (var k in map) if (Object.prototype.hasOwnProperty.call(map, k)) out = out.split("{" + k + "}").join(map[k]);
+  return out;
+}
+function bandLabel(key) { return t("band." + key); }
+function typeName(type) { return t("type." + type); }
+function isRTL() { return lang === "ar"; }
+function dirAttr() { return isRTL() ? "rtl" : "ltr"; }
+function nStudents(n) { return isRTL() ? n + " طالب" : n + (n === 1 ? " student" : " students"); }
+function nColumns(n) { return isRTL() ? n + " عمود" : n + (n === 1 ? " column" : " columns"); }
+function nClasses(n) { return isRTL() ? n + " فصل" : n + (n === 1 ? " class" : " classes"); }
+function fmtDate(iso) {
+  if (!iso) return "";
+  var p = String(iso).split("-");
+  if (p.length !== 3) return iso;
+  var months = t("months").split(",");
+  var m = parseInt(p[1], 10) - 1, d = parseInt(p[2], 10);
+  if (m < 0 || m > 11 || !isFinite(d)) return iso;
+  return isRTL() ? d + " " + months[m] : d + " " + months[m].slice(0, 3) + " " + p[0];
+}
+function labels() {
+  return {
+    student: t("col.student"), maxOf: t("col.maxOf"), band: t("col.band"),
+    weeklyAvg: t("col.weeklyAvg"), monthlyAvg: t("col.monthlyAvg"),
+    termAvg: t("col.termAvg"), overallAvg: t("col.overallAvg"),
+    bandLabel: bandLabel, typeName: typeName, unnamed: t("class.unnamed"),
+    marksSheet: t("rp.marksSheet"), classReport: t("rp.classReport"),
+    students: t("rp.students"), classAverage: t("rp.classAverage"),
+    overall: t("rp.overall"), distribution: t("rp.distribution")
+  };
+}
+</script>
+<script>
+"use strict";
+/* ================= school logo ================= */
+/* the crest, cropped to the shield and resized to 160px wide, embedded so the app needs no network */
+var DEFAULT_LOGO = "data:image/png;base64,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";
+var WD_MARK = '<svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#0E7C66"/><path d="M0 318h512v82a112 112 0 0 1-112 112H112A112 112 0 0 1 0 400z" fill="#0B6351"/><rect x="123" y="266" width="51" height="123" rx="18" fill="#fff"/><rect x="215" y="215" width="51" height="174" rx="18" fill="#fff"/><rect x="307" y="154" width="51" height="235" rx="18" fill="#fff"/><circle cx="404" cy="148" r="28" fill="#C8A24A"/></svg>';
+function logoSrc() {
+  var l = (typeof state !== "undefined" && state && state.school) ? state.school.logo : null;
+  if (l === "") return "";
+  if (typeof l === "string" && l.length > 40) return l;
+  return DEFAULT_LOGO;
+}
+function logoMarkHtml(cls) {
+  var s = logoSrc();
+  if (!s) return WD_MARK;
+  return '<img class="' + cls + '" src="' + s + '" alt="">';
+}
+function logoPreviewHtml() {
+  var s = logoSrc();
+  if (!s) return '<span class="tiny muted center" style="padding:4px">' + esc(t("set.logoNone")) + "</span>";
+  return '<img src="' + s + '" alt="">';
+}
+</script>
+<script>
+"use strict";
+/* ================= app shell: storage, sheet, toast, router ================= */
+var state = null;
+var saveTimer = null;
+var sheetOn = false;
+
+function loadState() {
+  try {
+    var raw = localStorage.getItem(STORE_KEY);
+    if (!raw) return emptyState();
+    return normalizeState(JSON.parse(raw));
+  } catch (e) {
+    try { var keep = localStorage.getItem(STORE_KEY); if (keep) localStorage.setItem(STORE_KEY + "_broken", keep); } catch (e2) {}
+    return emptyState();
+  }
+}
+function persist(now) {
+  clearTimeout(saveTimer);
+  var doIt = function () {
+    try {
+      state.lastSavedAt = Date.now();
+      localStorage.setItem(STORE_KEY, JSON.stringify(state));
+      paintSaveState();
+    } catch (e) {
+      toast(t("toast.saveFail"));
+    }
+  };
+  if (now) doIt(); else saveTimer = setTimeout(doIt, 350);
+}
+function paintSaveState() {
+  var el = document.getElementById("saveDot");
+  if (!el) return;
+  var d = state.lastSavedAt ? new Date(state.lastSavedAt) : null;
+  el.textContent = d ? t("c.saved") + " " + two(d.getHours()) + ":" + two(d.getMinutes()) : t("c.notSaved");
+}
+function two(n) { return (n < 10 ? "0" : "") + n; }
+function toast(msg, ms) {
+  var t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(function () { t.classList.remove("on"); }, ms || 2400);
+}
+function todayISO() {
+  var d = new Date();
+  return d.getFullYear() + "-" + two(d.getMonth() + 1) + "-" + two(d.getDate());
+}
+
+/* ---------- bottom sheet ---------- */
+function openSheet(title, bodyHtml, footHtml, onMount) {
+  var sheet = document.getElementById("sheet");
+  document.getElementById("sheetTitle").textContent = title;
+  document.getElementById("sheetBody").innerHTML = bodyHtml;
+  var foot = document.getElementById("sheetFoot");
+  foot.innerHTML = footHtml || "";
+  foot.style.display = footHtml ? "flex" : "none";
+  sheet.hidden = false;
+  document.getElementById("scrim").classList.add("on");
+  requestAnimationFrame(function () { sheet.classList.add("on"); });
+  sheetOn = true;
+  if (onMount) onMount(document.getElementById("sheetBody"));
+}
+function closeSheet() {
+  var sheet = document.getElementById("sheet");
+  sheet.classList.remove("on");
+  document.getElementById("scrim").classList.remove("on");
+  sheetOn = false;
+  setTimeout(function () { if (!sheetOn) sheet.hidden = true; }, 260);
+}
+
+/* ---------- router ---------- */
+function navigate(path) {
+  if (("#" + path) === location.hash) { render(); return; }
+  location.hash = path;
+}
+function currentRoute() {
+  var h = (location.hash || "").replace(/^#\/?/, "");
+  var seg = h.split("/").filter(function (x) { return x !== ""; });
+  return seg.map(decodeURIComponent);
+}
+function render() {
+  var r = currentRoute();
+  var view = document.getElementById("view");
+  var back = document.getElementById("backBtn");
+  var name = r[0] || "home";
+  var html = "";
+  if (name === "class") {
+    var cls = classById(state, r[1]);
+    if (!cls) { navigate("/home"); return; }
+    html = renderClass(cls, r[2] || "students");
+    back.hidden = false;
+  } else if (name === "entry") {
+    var c2 = classById(state, r[1]), col = columnById(c2, r[2]);
+    if (!c2 || !col) { navigate("/home"); return; }
+    html = renderEntry(c2, col);
+    back.hidden = false;
+  } else if (name === "report") {
+    var c3 = classById(state, r[2]);
+    if (!c3) { navigate("/home"); return; }
+    html = (r[1] === "student") ? renderStudentReport(c3, r[3]) : renderClassReport(c3);
+    back.hidden = false;
+  } else {
+    html = renderHome();
+    back.hidden = true;
+  }
+  view.innerHTML = html;
+  var bl = document.getElementById("brandLogo");
+  if (bl) bl.innerHTML = logoMarkHtml("mark-img");
+  document.title = (state.school.name ? state.school.name + " · " : "") + "WD Learning";
+  paintSaveState();
+  window.scrollTo(0, 0);
+}
+
+/* ---------- small view pieces ---------- */
+function pill(b) { return '<span class="pill ' + b.cls + '">' + esc(bandLabel(b.key)) + "</span>"; }
+function avgCell(p) { return p === null ? '<span class="muted">—</span>' : '<span class="num">' + fmtPct(p) + "</span>"; }
+function emptyBox(icon, title, text, btnHtml) {
+  return '<div class="card empty-state"><div class="ic">' + icon + "</div><h3>" + title + "</h3><p>" + text + "</p>" + (btnHtml ? '<div class="mt14">' + btnHtml + "</div>" : "") + "</div>";
+}
+var ICO = {
+  users: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 19v-1.6a3.4 3.4 0 0 0-3.4-3.4H6.4A3.4 3.4 0 0 0 3 17.4V19"/><circle cx="9.5" cy="8" r="3.4"/><path d="M21 19v-1.6a3.4 3.4 0 0 0-2.6-3.3M15.5 4.6a3.4 3.4 0 0 1 0 6.6"/></svg>',
+  grid: '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M9 9.5V20M15 9.5V20"/></svg>',
+  plus: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  print: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="4" y="9" width="16" height="7" rx="2"/><path d="M7 16h10v5H7z"/></svg>',
+  share: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>',
+  dots: '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>',
+  chev: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>'
+};
+</script>
+<script>
+"use strict";
+/* ================= home ================= */
+function renderHome() {
+  var classes = state.classes;
+  var totalStudents = 0, sum = 0, n = 0;
+  for (var i = 0; i < classes.length; i++) {
+    totalStudents += classes[i].students.length;
+    var co = classOverall(classes[i]);
+    if (co.avgPct !== null) { sum += co.avgPct; n++; }
+  }
+  var html = "";
+  html += '<section class="hero">';
+  html += '<div class="h-t">' + esc(t("home.title")) + "</div>";
+  html += '<div class="h-s">' + (state.school.year ? esc(t("set.year")) + ": " + esc(state.school.year) : esc(t("home.subtitle"))) + "</div>";
+  html += '<div class="stats">';
+  html += '<div class="stat"><b class="num">' + classes.length + "</b><span>" + esc(t("stat.class")) + "</span></div>";
+  html += '<div class="stat"><b class="num">' + totalStudents + "</b><span>" + esc(t("stat.students")) + "</span></div>";
+  html += '<div class="stat"><b class="num">' + (n ? fmtPct(sum / n) : "—") + "</b><span>" + esc(t("stat.avg")) + "</span></div>";
+  html += "</div></section>";
+
+  html += '<div class="mt14 stack">';
+  if (!classes.length) {
+    html += emptyBox(ICO.grid, t("home.emptyTitle"), t("home.emptyText"), '<button class="btn btn-primary btn-lg" data-act="new-class">' + ICO.plus + " " + esc(t("home.addClass")) + "</button>");
+  } else {
+    html += '<div class="row-between"><h2 style="font-size:14.5px;font-weight:800">' + esc(t("home.classes")) + '</h2><span class="small muted num">' + classes.length + "</span></div>";
+    for (var j = 0; j < classes.length; j++) html += classCard(classes[j]);
+    html += '<button class="btn btn-primary btn-lg btn-block" data-act="new-class">' + ICO.plus + " " + esc(t("home.addClass")) + "</button>";
+  }
+  html += "</div>";
+
+  html += '<div class="mt18 soon-card">';
+  html += "<h3>" + esc(t("soon.title")) + ' <span class="soon">' + esc(t("soon.badge")) + "</span></h3>";
+  html += "<ul><li><b>" + esc(t("soon.1")) + "</b></li><li><b>" + esc(t("soon.2")) + "</b></li><li><b>" + esc(t("soon.3")) + "</b></li></ul>";
+  html += "<p>" + esc(t("soon.note")) + "</p>";
+  html += "</div>";
+  html += '<div class="center mt14 tiny muted">WD Learning · ' + esc(t("app.versionLine")) + ' · <span id="saveDot">—</span></div>';
+  return html;
+}
+function classCard(cls) {
+  var co = classOverall(cls);
+  var b = bandOf(co.avgPct);
+  var initials = (cls.name || "•").trim().charAt(0);
+  var html = '<button class="class-card" data-act="open-class" data-id="' + cls.id + '">';
+  html += '<div class="cc-top"><div class="cc-ic">' + esc(initials) + "</div>";
+  html += '<div class="grow"><div class="cc-name">' + esc(cls.name || t("class.unnamed")) + "</div>";
+  html += '<div class="cc-meta">' + esc([cls.stage, cls.grade].filter(Boolean).join(" / ") || t("home.noStage")) + "</div></div>";
+  if (co.avgPct !== null) html += '<div class="center"><div class="num" style="font-weight:800;font-size:17px">' + fmtPct(co.avgPct) + '</div><div class="tiny muted">' + esc(t("home.avg")) + "</div></div>";
+  html += "</div>";
+  html += '<div class="cc-foot"><span class="num">' + esc(nStudents(cls.students.length)) + '</span><span class="dot"></span><span class="num">' + esc(nColumns(cls.columns.length)) + "</span>";
+  if (co.avgPct !== null) html += '<span class="dot"></span>' + pill(b);
+  html += '<span class="grow"></span><span class="chev">' + ICO.chev + "</span></div>";
+  html += "</button>";
+  return html;
+}
+
+/* ================= new / edit class ================= */
+function sheetClassForm(cls) {
+  var isNew = !cls;
+  var c = cls || { name: "", stage: "", grade: "" };
+  var stages = isRTL() ? ["ابتدائي", "إعدادي", "ثانوي", "أخرى"] : ["Primary", "Preparatory", "Secondary", "Other"];
+  var body = "";
+  body += '<div class="field"><label for="cfStage">' + esc(t("class.stage")) + '</label><select class="sel" id="cfStage">';
+  for (var i = 0; i < stages.length; i++) body += '<option value="' + esc(stages[i]) + '"' + (c.stage === stages[i] ? " selected" : "") + ">" + esc(stages[i]) + "</option>";
+  body += '<option value=""' + (!c.stage || stages.indexOf(c.stage) < 0 ? " selected" : "") + ">" + esc(t("c.none")) + "</option>";
+  body += "</select></div>";
+  body += '<div class="field"><label for="cfGrade">' + esc(t("class.grade")) + '</label><input class="inp" id="cfGrade" value="' + esc(c.grade) + '" placeholder="' + esc(t("class.gradePh")) + '" autocomplete="off"></div>';
+  body += '<div class="field"><label for="cfName">' + esc(t("class.name")) + '</label><input class="inp" id="cfName" value="' + esc(c.name) + '" placeholder="' + esc(t("class.namePh")) + '" autocomplete="off"></div>';
+  body += '<p class="hint">' + esc(t("class.hint")) + "</p>";
+  var foot = '<button class="btn" data-act="close-sheet">' + esc(t("c.cancel")) + '</button><button class="btn btn-primary" data-act="' + (isNew ? "create-class" : "save-class") + '"' + (isNew ? "" : ' data-id="' + cls.id + '"') + ">" + esc(t("c.save")) + "</button>";
+  openSheet(isNew ? t("class.new") : t("class.edit"), body, foot, function (el) {
+    var f = el.querySelector("#cfName"); if (f) f.focus();
+  });
+}
+
+/* ================= global settings ================= */
+function sheetSettings() {
+  var body = "";
+  body += '<div class="field"><label for="gsSchool">' + esc(t("set.school")) + '</label><input class="inp" id="gsSchool" value="' + esc(state.school.name) + '" placeholder="' + esc(t("set.schoolPh")) + '" autocomplete="off"></div>';
+  body += '<div class="field"><label for="gsYear">' + esc(t("set.year")) + '</label><input class="inp" id="gsYear" value="' + esc(state.school.year) + '" placeholder="' + esc(t("set.yearPh")) + '" autocomplete="off"></div>';
+  body += '<div class="divider"></div>';
+  body += '<div class="flabel">' + esc(t("set.logo")) + "</div>";
+  body += '<div class="row mt6" style="gap:12px"><span class="logo-tile" id="logoPrev">' + logoPreviewHtml() + '</span><div class="grow"><p class="hint" style="margin:0">' + esc(t("set.logoHint")) + "</p></div></div>";
+  body += '<div class="grid2 mt10"><button class="btn btn-soft" data-act="logo-change">' + esc(t("set.logoChange")) + '</button><button class="btn" data-act="logo-remove">' + esc(t("set.logoRemove")) + "</button></div>";
+  body += '<button class="btn btn-ghost btn-sm btn-block mt6" data-act="logo-restore">' + esc(t("set.logoRestore")) + "</button>";
+  body += '<input type="file" id="logoFile" accept="image/*" class="hide">';
+  body += '<div class="divider"></div>';
+  body += '<div class="flabel">' + esc(t("set.backup")) + "</div>";
+  body += '<p class="hint" style="margin-top:0">' + esc(t("set.backupHint")) + "</p>";
+  body += '<div class="grid2 mt10"><button class="btn btn-soft" data-act="export-json">' + esc(t("set.export")) + '</button><button class="btn btn-soft" data-act="import-json">' + esc(t("set.import")) + "</button></div>";
+  body += '<input type="file" id="importFile" accept=".json,application/json" class="hide">';
+  body += '<div class="divider"></div>';
+  body += '<div class="flabel">' + esc(t("set.about")) + "</div>";
+  body += '<p class="small muted" style="line-height:1.75">' + esc(t("set.aboutText")) + "</p>";
+  body += '<div class="divider"></div>';
+  body += '<button class="btn btn-danger btn-block" data-act="wipe-all">' + esc(t("set.wipe")) + "</button>";
+  body += '<p class="hint center">' + esc(t("set.wipeHint")) + "</p>";
+  openSheet(t("set.title"), body, '<button class="btn btn-primary btn-block" data-act="save-settings">' + esc(t("c.save")) + "</button>");
+}
+function doExportJson() {
+  downloadText("wd-learning-backup-" + todayISO() + ".json", JSON.stringify(state, null, 2), "application/json");
+  toast(t("toast.exported"));
+}
+/* shrink a chosen picture before it goes into the saved state */
+function resizeImageFile(file, maxW, cb) {
+  var fr = new FileReader();
+  fr.onload = function () {
+    var img = new Image();
+    img.onload = function () {
+      var scale = Math.min(1, maxW / img.width);
+      var w = Math.max(1, Math.round(img.width * scale)), h = Math.max(1, Math.round(img.height * scale));
+      var cv = document.createElement("canvas");
+      cv.width = w; cv.height = h;
+      var ctx = cv.getContext("2d");
+      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
+      ctx.drawImage(img, 0, 0, w, h);
+      try { cb(cv.toDataURL("image/jpeg", 0.88)); } catch (e) { toast(t("toast.downloadFail")); }
+    };
+    img.onerror = function () { toast(t("toast.downloadFail")); };
+    img.src = fr.result;
+  };
+  fr.onerror = function () { toast(t("toast.downloadFail")); };
+  fr.readAsDataURL(file);
+}
+function downloadText(filename, text, mime) {
+  try {
+    var blob = new Blob([text], { type: (mime || "text/plain") + ";charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 1500);
+    return true;
+  } catch (e) { toast(t("toast.downloadFail")); return false; }
+}
+</script>
+<script>
+"use strict";
+/* ================= class view ================= */
+function renderClass(cls, tab) {
+  var co = classOverall(cls);
+  var html = "";
+  html += '<section class="card card-p" style="background:linear-gradient(180deg,#FFFFFF,#F8FBFA)">';
+  html += '<div class="row-between" style="align-items:flex-start">';
+  html += '<div class="grow"><div class="cc-name" style="font-size:17px">' + esc(cls.name || t("class.unnamed")) + "</div>";
+  html += '<div class="cc-meta">' + esc([cls.stage, cls.grade].filter(Boolean).join(" / ") || t("home.noStage")) + "</div></div>";
+  html += '<div class="center"><div class="num" style="font-weight:800;font-size:20px;line-height:1.1">' + fmtPct(co.avgPct) + '</div><div class="tiny muted">' + esc(t("home.avg")) + "</div></div>";
+  html += "</div>";
+  html += '<div class="cc-foot" style="border-top:0;padding-top:9px;margin-top:9px"><span class="num">' + esc(nStudents(cls.students.length)) + '</span><span class="dot"></span><span class="num">' + esc(nColumns(cls.columns.length)) + "</span><span class=\"grow\"></span>";
+  if (co.avgPct !== null) html += pill(bandOf(co.avgPct));
+  html += "</div></section>";
+
+  html += '<div class="seg mt14" role="tablist">';
+  var tabs = [["students", "tab.students"], ["grades", "tab.grades"], ["reports", "tab.reports"], ["settings", "tab.settings"]];
+  for (var i = 0; i < tabs.length; i++) {
+    html += '<button role="tab" data-act="tab" data-id="' + tabs[i][0] + '" aria-selected="' + (tab === tabs[i][0] ? "true" : "false") + '">' + esc(t(tabs[i][1])) + "</button>";
+  }
+  html += "</div>";
+
+  if (tab === "grades") html += renderGradesTab(cls);
+  else if (tab === "reports") html += renderReportsTab(cls);
+  else if (tab === "settings") html += renderSettingsTab(cls);
+  else html += renderStudentsTab(cls);
+  return html;
+}
+
+/* ---------- students ---------- */
+function renderStudentsTab(cls) {
+  var html = "";
+  if (!cls.students.length) {
+    html += emptyBox(ICO.users, t("stu.emptyTitle"), t("stu.emptyText"),
+      '<button class="btn btn-primary btn-block" data-act="add-student">' + ICO.plus + " " + esc(t("stu.add")) + "</button>" +
+      '<button class="btn btn-soft btn-block mt10" data-act="paste-students">' + esc(t("stu.paste")) + "</button>");
+    return html;
+  }
+  html += '<div class="row" style="gap:8px;flex-wrap:wrap">';
+  html += '<button class="btn btn-primary btn-sm" data-act="add-student">' + ICO.plus + " " + esc(t("stu.add")) + "</button>";
+  html += '<button class="btn btn-soft btn-sm" data-act="paste-students">' + esc(t("stu.paste")) + "</button>";
+  html += '<span class="grow"></span>';
+  html += '<button class="btn btn-ghost btn-sm" data-act="sort-students">' + esc(t("stu.sortAZ")) + "</button>";
+  html += "</div>";
+  html += '<div class="list mt10">';
+  for (var i = 0; i < cls.students.length; i++) {
+    var st = cls.students[i];
+    var o = overallStats(cls, st.id);
+    html += '<div class="lrow tap" data-act="student-menu" data-id="' + st.id + '">';
+    html += '<span class="idx num">' + (i + 1) + "</span>";
+    html += '<div class="grow"><div class="nm trunc">' + esc(st.name) + "</div>";
+    html += '<div class="sub">' + (o.pct === null ? esc(t("stu.noMarks")) : esc(t("col.overall")) + " " + fmtPct(o.pct)) + "</div></div>";
+    if (o.pct !== null) html += pill(bandOf(o.pct));
+    html += '<button class="icon-btn plain" data-act="student-menu" data-id="' + st.id + '" aria-label="' + esc(t("c.edit")) + '">' + ICO.dots + "</button>";
+    html += "</div>";
+  }
+  html += "</div>";
+  return html;
+}
+function sheetStudentMenu(cls, sid) {
+  var st = studentById(cls, sid);
+  if (!st) return;
+  var o = overallStats(cls, sid);
+  var body = "";
+  body += '<div class="row" style="gap:12px"><div class="cc-ic">' + esc(st.name.trim().charAt(0)) + "</div>";
+  body += '<div class="grow"><div class="nm" style="font-weight:800;font-size:16px">' + esc(st.name) + "</div>";
+  body += '<div class="sub small muted">' + (o.pct === null ? esc(t("stu.noMarks")) : esc(t("col.overall")) + " " + fmtPct(o.pct) + " · " + bandLabel(bandOf(o.pct).key)) + "</div></div>";
+  body += o.pct !== null ? pill(bandOf(o.pct)) : "";
+  body += "</div><div class=\"divider\"></div>";
+  body += '<button class="btn btn-block" data-act="rename-student" data-id="' + sid + '">' + esc(t("stu.rename")) + "</button>";
+  body += '<div class="grid2 mt10"><button class="btn" data-act="move-student" data-id="' + sid + '" data-dir="-1">' + esc(t("stu.up")) + '</button><button class="btn" data-act="move-student" data-id="' + sid + '" data-dir="1">' + esc(t("stu.down")) + "</button></div>";
+  body += '<button class="btn btn-danger btn-block mt14" data-act="remove-student" data-id="' + sid + '">' + esc(t("stu.remove")) + "</button>";
+  openSheet(st.name, body, "");
+}
+function sheetRenameStudent(cls, sid) {
+  var st = studentById(cls, sid);
+  if (!st) return;
+  var body = '<div class="field"><label for="rnName">' + esc(t("stu.newName")) + '</label><input class="inp" id="rnName" value="' + esc(st.name) + '" autocomplete="off"></div>';
+  openSheet(t("stu.rename"), body, '<button class="btn" data-act="close-sheet">' + esc(t("c.cancel")) + '</button><button class="btn btn-primary" data-act="save-rename" data-id="' + sid + '">' + esc(t("c.save")) + "</button>", function (el) {
+    var f = el.querySelector("#rnName"); if (f) { f.focus(); f.select(); }
+  });
+}
+function sheetAddStudent(cls) {
+  var body = '<div class="field"><label for="nsName">' + esc(t("stu.newName")) + '</label><input class="inp" id="nsName" placeholder="' + esc(t("stu.newNamePh")) + '" autocomplete="off"></div>';
+  openSheet(t("stu.add"), body, '<button class="btn" data-act="close-sheet">' + esc(t("c.cancel")) + '</button><button class="btn btn-primary" data-act="create-student">' + esc(t("c.add")) + "</button>", function (el) {
+    var f = el.querySelector("#nsName"); if (f) f.focus();
+  });
+}
+function sheetPasteStudents() {
+  var body = '<div class="field"><label for="psText">' + esc(t("stu.pasteHint")) + '</label><textarea class="ta" id="psText" placeholder="' + esc(t("stu.pastePh")) + '"></textarea></div>';
+  body += '<p class="hint" id="psCount"></p>';
+  openSheet(t("stu.pasteTitle"), body, '<button class="btn" data-act="close-sheet">' + esc(t("c.cancel")) + '</button><button class="btn btn-primary" data-act="create-paste">' + esc(t("c.add")) + "</button>", function (el) {
+    var ta = el.querySelector("#psText");
+    var cnt = el.querySelector("#psCount");
+    var upd = function () {
+      var names = parseNames(ta.value);
+      cnt.textContent = names.length ? fill(t("stu.pasteBtn"), { n: names.length }) : "";
+    };
+    ta.addEventListener("input", upd);
+    ta.focus(); upd();
+  });
+}
+function parseNames(text) {
+  var out = [];
+  var lines = String(text || "").split(/\r?\n/);
+  for (var i = 0; i < lines.length; i++) {
+    var s = normalizeDigits(lines[i]).replace(/\s+/g, " ").trim();
+    s = s.replace(/^[\-–—•*·)\]]+\s*/, "");
+    s = s.replace(/^\(?\d{1,3}[\.\)\-\u2013]\s*/, "");
+    s = s.replace(/[\-–—•*·]+\s*$/, "").trim();
+    if (s.length > 0) out.push(s);
+  }
+  return out;
+}
+
+/* ---------- grades ---------- */
+function renderGradesTab(cls) {
+  var html = "";
+  var any = false;
+  for (var ti = 0; ti < TYPES.length; ti++) {
+    var type = TYPES[ti];
+    var cols = columnsOf(cls, type);
+    if (!cols.length) continue;
+    any = true;
+    html += '<div class="row-between mt14" style="margin-bottom:7px"><div class="flabel" style="margin:0">' + esc(typeName(type)) + '</div><span class="tiny muted num">' + cols.length + "</span></div>";
+    html += '<div class="list">';
+    for (var i = 0; i < cols.length; i++) {
+      var c = cols[i], st = columnStats(cls, c.id);
+      html += '<div class="lrow tap" data-act="open-entry" data-id="' + c.id + '">';
+      html += '<div class="grow"><div class="nm trunc">' + esc(c.title) + "</div>";
+      html += '<div class="sub">' + esc(fill(t("gr.max"), { n: c.max })) + " · " + esc(fill(t("gr.entered"), { a: st.count, b: st.students })) + (st.count ? " · " + esc(fill(t("gr.avg"), { x: fmtNum(st.avg) })) : "") + "</div>";
+      if (st.invalid) html += '<div class="err" style="margin-top:2px">' + esc(fill(t("gr.invalid"), { n: st.invalid })) + "</div>";
+      html += "</div>";
+      if (st.count) html += '<div class="center"><div class="num" style="font-weight:800">' + fmtPct(st.avgPct) + '</div><div class="tiny muted">' + fmtNum(st.avg) + "/" + c.max + "</div></div>";
+      html += '<button class="icon-btn plain" data-act="column-menu" data-id="' + c.id + '">' + ICO.dots + "</button>";
+      html += "</div>";
+    }
+    html += "</div>";
+  }
+  if (!any) {
+    html += emptyBox(ICO.grid, t("gr.emptyTitle"), t("gr.emptyText"), '<button class="btn btn-primary btn-block" data-act="new-column">' + ICO.plus + " " + esc(t("gr.add")) + "</button>");
+  } else {
+    html += '<div class="grid2 mt14"><button class="btn btn-primary" data-act="new-column">' + ICO.plus + " " + esc(t("gr.add")) + '</button><button class="btn" data-act="view-sheet">' + esc(t("gr.viewSheet")) + "</button></div>";
+  }
+  return html;
+}
+function sheetColumnForm(cls, colId) {
+  var c = colId ? columnById(cls, colId) : null;
+  var type = c ? c.type : "weekly";
+  var body = "";
+  body += '<div class="field"><label for="ccType">' + esc(t("gr.type")) + '</label><select class="sel" id="ccType">';
+  for (var i = 0; i < TYPES.length; i++) body += '<option value="' + TYPES[i] + '"' + (type === TYPES[i] ? " selected" : "") + ">" + esc(typeName(TYPES[i])) + "</option>";
+  body += "</select></div>";
+  body += '<div class="field"><label for="ccTitle">' + esc(t("gr.title")) + '</label><input class="inp" id="ccTitle" value="' + esc(c ? c.title : "") + '" placeholder="' + esc(t("gr.titlePh")) + '" autocomplete="off"></div>';
+  body += '<div class="grid2"><div class="field"><label for="ccMax">' + esc(t("gr.maxLabel")) + '</label><input class="inp num" id="ccMax" inputmode="decimal" value="' + (c ? c.max : TYPE_DEFAULT_MAX[type]) + '"></div>';
+  body += '<div class="field"><label for="ccDate">' + esc(t("gr.date")) + ' <span class="muted">(' + esc(t("c.optional")) + ')</span></label><input class="inp" id="ccDate" type="date" value="' + esc(c ? c.date : todayISO()) + '"></div></div>';
+  var foot = "";
+  if (c) foot += '<button class="btn btn-danger" data-act="delete-column" data-id="' + c.id + '">' + esc(t("c.delete")) + "</button>";
+  foot += '<button class="btn" data-act="close-sheet">' + esc(t("c.cancel")) + "</button>";
+  foot += '<button class="btn btn-primary" data-act="' + (c ? "save-column" : "create-column") + '"' + (c ? ' data-id="' + c.id + '"' : "") + ">" + esc(t("c.save")) + "</button>";
+  openSheet(c ? t("gr.editCol") : t("gr.newCol"), body, foot, function (el) {
+    var sel = el.querySelector("#ccType"), mx = el.querySelector("#ccMax"), ti = el.querySelector("#ccTitle");
+    sel.addEventListener("change", function () {
+      if (!colId) mx.value = TYPE_DEFAULT_MAX[sel.value];
+    });
+    if (!colId && ti) ti.focus();
+  });
+}
+function sheetColumnMenu(cls, colId) {
+  var c = columnById(cls, colId);
+  if (!c) return;
+  var st = columnStats(cls, c.id);
+  var body = '<div class="row-between"><div><div style="font-weight:800">' + esc(c.title) + '</div><div class="small muted">' + esc(typeName(c.type)) + " · " + esc(fill(t("gr.max"), { n: c.max })) + (c.date ? " · " + esc(fmtDate(c.date)) : "") + "</div></div>";
+  if (st.count) body += pill(bandOf(st.avgPct));
+  body += "</div><div class=\"divider\"></div>";
+  body += '<button class="btn btn-block" data-act="open-entry" data-id="' + c.id + '">' + esc(t("en.title")) + "</button>";
+  body += '<button class="btn btn-block mt10" data-act="edit-column" data-id="' + c.id + '">' + esc(t("gr.editCol")) + "</button>";
+  openSheet(c.title, body, "");
+}
+
+/* ---------- class settings ---------- */
+function renderSettingsTab(cls) {
+  var stages = isRTL() ? ["ابتدائي", "إعدادي", "ثانوي", "أخرى"] : ["Primary", "Preparatory", "Secondary", "Other"];
+  var html = '<div class="card card-p">';
+  html += '<div class="flabel">' + esc(t("cs.info")) + "</div>";
+  html += '<div class="field"><label for="csName">' + esc(t("class.name")) + '</label><input class="inp" id="csName" value="' + esc(cls.name) + '"></div>';
+  html += '<div class="field"><label for="csStage">' + esc(t("class.stage")) + '</label><select class="sel" id="csStage">';
+  for (var i = 0; i < stages.length; i++) html += '<option value="' + esc(stages[i]) + '"' + (cls.stage === stages[i] ? " selected" : "") + ">" + esc(stages[i]) + "</option>";
+  html += '<option value=""' + (!cls.stage || stages.indexOf(cls.stage) < 0 ? " selected" : "") + ">" + esc(t("c.none")) + "</option></select></div>";
+  html += '<div class="field"><label for="csGrade">' + esc(t("class.grade")) + '</label><input class="inp" id="csGrade" value="' + esc(cls.grade) + '"></div>';
+  html += "</div>";
+
+  html += '<div class="card card-p mt14">';
+  html += '<div class="flabel">' + esc(t("cs.weights")) + "</div>";
+  html += '<p class="hint" style="margin-top:0">' + esc(t("cs.weightsHint")) + "</p>";
+  html += '<div class="grid2 mt10" style="grid-template-columns:1fr 1fr 1fr;gap:8px">';
+  for (var w = 0; w < WEIGHT_KEYS.length; w++) {
+    var k = WEIGHT_KEYS[w];
+    html += '<div><label class="flabel" style="font-size:11px" for="csW-' + k + '">' + esc(typeName(k)) + '</label><input class="inp num center" id="csW-' + k + '" inputmode="decimal" value="' + cls.weights[k] + '"></div>';
+  }
+  html += "</div></div>";
+
+  html += '<button class="btn btn-primary btn-lg btn-block mt14" data-act="save-class-settings" data-id="' + cls.id + '">' + esc(t("c.save")) + "</button>";
+
+  html += '<div class="card card-p mt18">';
+  html += '<div class="flabel">' + esc(t("cs.danger")) + "</div>";
+  html += '<button class="btn btn-danger btn-block mt6" data-act="delete-class" data-id="' + cls.id + '">' + esc(t("cs.deleteClass")) + "</button></div>";
+  return html;
+}
+</script>
+<script>
+"use strict";
+/* ================= fast mark entry for one column ================= */
+function renderEntry(cls, col) {
+  var st = columnStats(cls, col.id);
+  var idx = -1;
+  for (var i = 0; i < cls.columns.length; i++) if (cls.columns[i].id === col.id) idx = i;
+  var prev = idx > 0 ? cls.columns[idx - 1] : null;
+  var next = idx >= 0 && idx < cls.columns.length - 1 ? cls.columns[idx + 1] : null;
+
+  var html = '<section class="entry-head">';
+  html += '<div class="row-between" style="align-items:flex-start"><div class="grow">';
+  html += '<div class="eh-title">' + esc(col.title) + "</div>";
+  html += '<div class="eh-meta"><span class="pill n">' + esc(typeName(col.type)) + '</span><span class="pill n">' + esc(fill(t("gr.max"), { n: col.max })) + "</span>";
+  if (col.date) html += '<span class="pill n">' + esc(fmtDate(col.date)) + "</span>";
+  html += "</div></div>";
+  if (st.count) html += '<div class="center"><div class="num" style="font-weight:800;font-size:19px">' + fmtPct(st.avgPct) + '</div><div class="tiny muted">' + esc(t("home.avg")) + "</div></div>";
+  html += "</div>";
+  html += '<p class="hint" style="margin-top:10px">' + esc(t("en.hint")) + "</p>";
+  html += "</section>";
+
+  if (!cls.students.length) {
+    html += '<div class="mt14">' + emptyBox(ICO.users, t("stu.emptyTitle"), t("en.noStudents"), "") + "</div>";
+    return html;
+  }
+
+  html += '<div class="entry-list">';
+  for (var s = 0; s < cls.students.length; s++) {
+    var stu = cls.students[s];
+    var v = getMark(cls, stu.id, col.id);
+    var bad = (v !== null && !markIsValid(v, col.max));
+    var p = v === null ? null : pctOf(v, col.max);
+    html += '<div class="erow">';
+    html += '<span class="idx" style="width:24px;height:24px;border-radius:7px;background:var(--line2);color:var(--ink2);display:grid;place-items:center;font-size:11px;font-weight:800;flex:0 0 auto">' + (s + 1) + "</span>";
+    html += '<div class="grow"><div class="nm">' + esc(stu.name) + "</div></div>";
+    html += '<div class="pct num' + (p !== null ? " set" : "") + '" id="pct-' + stu.id + '">' + (p !== null ? fmtNum(p, 0) + "%" : "—") + "</div>";
+    html += '<input class="mk' + (v !== null ? " filled" : "") + (bad ? " bad" : "") + '" type="text" inputmode="decimal" enterkeyhint="next" autocomplete="off" spellcheck="false"';
+    html += ' data-sid="' + stu.id + '" data-max="' + col.max + '" value="' + (v === null ? "" : esc(String(v))) + '" aria-label="' + esc(stu.name) + '">';
+    html += "</div>";
+  }
+  html += "</div>";
+
+  html += '<div class="entry-foot">';
+  html += '<div class="info" id="entryInfo">' + esc(fill(t("en.entered"), { a: st.count, b: cls.students.length })) + " · " + esc(fill(t("en.average"), { x: st.count ? fmtNum(st.avg) : "—" })) + '<br><span class="muted">' + esc(t("en.autosave")) + "</span></div>";
+  html += "</div>";
+
+  html += '<div class="grid2 mt14 no-print">';
+  html += '<button class="btn" data-act="prev-col" ' + (prev ? 'data-id="' + prev.id + '"' : "disabled") + ">" + esc(t("en.prev")) + "</button>";
+  html += '<button class="btn" data-act="next-col" ' + (next ? 'data-id="' + next.id + '"' : "disabled") + ">" + esc(t("en.next")) + "</button>";
+  html += "</div>";
+  return html;
+}
+function entryInfoText(cls, col) {
+  var st = columnStats(cls, col.id);
+  var invalid = st.invalid;
+  var txt = fill(t("en.entered"), { a: st.count, b: cls.students.length }) + " · " + fill(t("en.average"), { x: st.count ? fmtNum(st.avg) : "—" });
+  if (invalid) txt = fill(t("en.invalidWarn"), { n: invalid, m: col.max }) + "<br>" + txt;
+  return txt + '<br><span class="muted">' + esc(t("en.autosave")) + "</span>";
+}
+</script>
+<script>
+"use strict";
+/* ================= reports ================= */
+function renderReportsTab(cls) {
+  var html = '<div class="card card-p">';
+  html += '<div class="flabel">' + esc(t("rp.classReport")) + "</div>";
+  html += '<p class="hint" style="margin-top:0">' + esc(t("rp.hint")) + "</p>";
+  html += '<button class="btn btn-primary btn-block mt10" data-act="open-class-report">' + esc(t("rp.classReport")) + "</button>";
+  html += "</div>";
+
+  html += '<div class="card card-p mt14">';
+  html += '<div class="flabel">' + esc(t("rp.studentReport")) + "</div>";
+  if (cls.students.length) {
+    html += '<div class="field mt6"><select class="sel" id="rpStudent">';
+    for (var i = 0; i < cls.students.length; i++) html += '<option value="' + cls.students[i].id + '">' + (i + 1) + " · " + esc(cls.students[i].name) + "</option>";
+    html += "</select></div>";
+    html += '<button class="btn btn-soft btn-block mt10" data-act="open-student-report">' + esc(t("rp.studentReport")) + "</button>";
+  } else {
+    html += '<p class="hint" style="margin-top:0">' + esc(t("stu.emptyText")) + "</p>";
+  }
+  html += "</div>";
+
+  html += '<div class="card card-p mt14">';
+  html += '<div class="flabel">' + esc(t("rp.exportCsv")) + "</div>";
+  html += '<button class="btn btn-block mt6" data-act="export-csv">' + esc(t("rp.exportCsv")) + "</button></div>";
+  return html;
+}
+function reportHead(title, sub, sub2) {
+  var html = '<div class="rep-h">';
+  html += logoMarkHtml("rep-logo");
+  html += '<div class="grow"><div class="rep-t">' + esc(title) + "</div>";
+  if (sub) html += '<div class="rep-s">' + esc(sub) + "</div>";
+  if (sub2) html += '<div class="rep-s2">' + esc(sub2) + "</div>";
+  html += "</div>";
+  html += "</div>";
+  return html;
+}
+function reportToolbar(kind, sid) {
+  var html = '<div class="no-print" style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap">';
+  html += '<button class="btn btn-primary btn-sm" data-act="print">' + ICO.print + " " + esc(t("rp.print")) + "</button>";
+  html += '<button class="btn btn-sm" data-act="share-report" data-kind="' + kind + '"' + (sid ? ' data-id="' + sid + '"' : "") + ">" + ICO.share + " " + esc(t("rp.share")) + "</button>";
+  html += "</div>";
+  return html;
+}
+/* zero-based bars: the fill is the value itself, so 74% and 70% cannot look alike.
+   The fill colour is still the band of that value and nothing else. */
+function bars(items) {
+  var html = '<div class="chart"><div class="plot">';
+  var marks = [100, 75, 50, 25];
+  for (var g = 0; g < marks.length; g++) {
+    html += '<div class="gline" style="bottom:' + marks[g] + '%"><span>' + marks[g] + "</span></div>";
+  }
+  for (var i = 0; i < items.length; i++) {
+    var it = items[i];
+    var bc = it.pct === null ? "none" : bandOf(it.pct).cls;
+    var h = it.pct === null ? 0 : Math.min(100, Math.max(0, it.pct));
+    html += '<div class="bcol"><div class="bar ' + bc + '" style="height:' + h + '%">';
+    html += '<span class="bv">' + (it.pct === null ? "—" : fmtNum(it.pct, 0) + "%") + "</span>";
+    html += "</div></div>";
+  }
+  html += '</div><div class="blabels">';
+  for (var j = 0; j < items.length; j++) html += "<span>" + esc(items[j].label) + "</span>";
+  html += "</div></div>";
+  return html;
+}
+function renderClassReport(cls) {
+  var co = classOverall(cls);
+  var dist = bandDistribution(cls);
+  var html = reportToolbar("class");
+  html += '<div class="report">';
+  html += reportHead(t("rp.classReport"), state.school.name ? state.school.name + (state.school.year ? " · " + state.school.year : "") : "", classTitle(cls, t("class.unnamed")));
+  html += '<div class="rep-body">';
+  html += '<div class="big-avg"><div class="v num' + (co.avgPct === null ? "" : " bandc-" + bandOf(co.avgPct).cls) + '">' + fmtPct(co.avgPct) + '</div><div class="grow"><div class="l">' + esc(t("rp.classAverage")) + "</div>";
+  html += '<div class="small muted">' + esc(t("rp.students")) + ": " + cls.students.length + "</div></div>";
+  if (co.avgPct !== null) html += pill(bandOf(co.avgPct));
+  html += "</div>";
+
+  html += '<div class="rep-sec"><h4>' + esc(t("rp.distribution")) + "</h4>";
+  html += '<div class="row" style="gap:6px;flex-wrap:wrap">';
+  var order = ["excellent", "good", "pass", "fail"];
+  for (var i = 0; i < order.length; i++) {
+    var b = null;
+    for (var j = 0; j < BANDS.length; j++) if (BANDS[j].key === order[i]) b = BANDS[j];
+    html += '<span class="pill ' + (b ? b.cls : "n") + '">' + esc(bandLabel(order[i])) + " (" + dist[order[i]] + ")</span>";
+  }
+  html += "</div></div>";
+
+  html += '<div class="rep-sec"><h4>' + esc(t("rp.breakdown")) + "</h4>";
+  html += bars([
+    { label: t("col.weekly"), pct: classTypeAverage(cls, "weekly").avgPct },
+    { label: t("col.monthly"), pct: classTypeAverage(cls, "monthly").avgPct },
+    { label: t("col.term"), pct: classTypeAverage(cls, "term").avgPct },
+    { label: t("col.overall"), pct: co.avgPct }
+  ]);
+  html += "</div>";
+
+  html += '<div class="rep-sec"><h4>' + esc(t("col.student")) + "</h4>";
+  html += '<div class="tbl-wrap"><table class="tbl tbl-c"><thead><tr><th style="text-align:start">' + esc(t("col.student")) + "</th>";
+  html += "<th>" + esc(t("col.weekly")) + "</th><th>" + esc(t("col.monthly")) + "</th><th>" + esc(t("col.term")) + "</th><th>" + esc(t("col.overall")) + "</th><th>" + esc(t("col.band")) + "</th></tr></thead><tbody>";
+  for (var s = 0; s < cls.students.length; s++) {
+    var st = cls.students[s];
+    var w = typeStats(cls, st.id, "weekly"), m = typeStats(cls, st.id, "monthly"), tm = typeStats(cls, st.id, "term"), o = overallStats(cls, st.id);
+    html += '<tr><td class="nm">' + esc(st.name) + "</td>";
+    html += "<td>" + avgCell(w.pct) + "</td><td>" + avgCell(m.pct) + "</td><td>" + avgCell(tm.pct) + "</td>";
+    html += '<td class="avg' + (o.pct === null ? "" : " bandc-" + bandOf(o.pct).cls) + '">' + (o.pct === null ? '<span class="muted">—</span>' : fmtPct(o.pct)) + "</td>";
+    html += "<td>" + (o.pct === null ? '<span class="muted">—</span>' : pill(bandOf(o.pct))) + "</td></tr>";
+  }
+  html += "</tbody></table></div></div>";
+  html += "</div>";
+  html += '<div class="rep-foot"><span>' + esc(t("rp.generated")) + "</span><span>" + esc(fmtDate(todayISO())) + "</span></div>";
+  html += "</div>";
+  return html;
+}
+function renderStudentReport(cls, sid) {
+  var st = studentById(cls, sid);
+  if (!st) return emptyBox(ICO.users, t("stu.emptyTitle"), t("stu.emptyText"), "");
+  var o = overallStats(cls, sid);
+  var html = reportToolbar("student", sid);
+  html += '<div class="report">';
+  html += reportHead(t("rp.marksSheet"), state.school.name ? state.school.name + (state.school.year ? " · " + state.school.year : "") : "", classTitle(cls, t("class.unnamed")));
+  html += '<div class="rep-body">';
+  html += '<div style="font-size:19px;font-weight:800;line-height:1.4">' + esc(st.name) + "</div>";
+  html += '<div class="small muted">' + esc(t("rp.student")) + "</div>";
+  html += '<div class="mt14 big-avg"><div class="v num' + (o.pct === null ? "" : " bandc-" + bandOf(o.pct).cls) + '">' + fmtPct(o.pct) + '</div><div class="grow"><div class="l">' + esc(t("rp.overall")) + "</div>";
+  var enteredCols = 0;
+  for (var ci = 0; ci < cls.columns.length; ci++) if (getMark(cls, sid, cls.columns[ci].id) !== null) enteredCols++;
+  html += '<div class="small muted">' + esc(fill(t("gr.entered"), { a: enteredCols, b: cls.columns.length })) + "</div></div>";
+  if (o.pct !== null) html += pill(bandOf(o.pct));
+  html += "</div>";
+
+  if (o.pct === null) {
+    html += '<p class="hint mt14">' + esc(t("rp.noMarks")) + "</p>";
+  } else {
+    html += '<div class="rep-sec mt18"><h4>' + esc(t("rp.breakdown")) + "</h4>";
+    var items = [];
+    for (var i = 0; i < WEIGHT_KEYS.length; i++) {
+      var tt = typeStats(cls, sid, WEIGHT_KEYS[i]);
+      if (tt.pct !== null) items.push({ label: t("col." + (WEIGHT_KEYS[i] === "term" ? "term" : WEIGHT_KEYS[i])), pct: tt.pct });
+    }
+    var cu = typeStats(cls, sid, "custom");
+    if (cu.pct !== null) items.push({ label: t("col.custom"), pct: cu.pct });
+    items.push({ label: t("col.overall"), pct: o.pct });
+    html += bars(items);
+    html += '<div class="kpi mt10">';
+    for (var k = 0; k < WEIGHT_KEYS.length; k++) {
+      var s2 = typeStats(cls, sid, WEIGHT_KEYS[k]);
+      if (s2.pct === null) continue;
+      html += '<div class="k"><div class="kl">' + esc(typeName(WEIGHT_KEYS[k])) + '</div><div class="kv num">' + fmtPct(s2.pct) + '</div><div class="km">' + esc(fill(t("gr.entered"), { a: s2.count, b: s2.columns })) + "</div></div>";
+    }
+    html += "</div></div>";
+  }
+
+  if (cls.columns.length) {
+    html += '<div class="rep-sec"><h4>' + esc(t("rp.column")) + "</h4>";
+    html += '<div class="tbl-wrap"><table class="tbl"><thead><tr><th style="text-align:start">' + esc(t("rp.column")) + "</th><th>" + esc(t("gr.type")) + "</th><th>" + esc(t("gr.date")) + "</th><th>" + esc(t("rp.mark")) + "</th><th>" + esc(t("rp.percent")) + "</th></tr></thead><tbody>";
+    for (var c = 0; c < cls.columns.length; c++) {
+      var col = cls.columns[c], v = getMark(cls, sid, col.id);
+      var pv = (v === null || !markIsValid(v, col.max)) ? null : pctOf(v, col.max);
+      html += '<tr><td class="nm" style="text-align:start">' + esc(col.title) + "</td>";
+      html += '<td style="color:var(--ink3);font-size:10.5px">' + esc(typeName(col.type)) + "</td>";
+      html += '<td style="color:var(--ink3);font-size:10.5px">' + esc(col.date ? fmtDate(col.date) : "—") + "</td>";
+      html += '<td class="num">' + (v === null ? '<span class="muted">—</span>' : '<span class="num-ltr">' + esc(String(v)) + ' <span class="muted" style="font-size:10px">/ ' + col.max + "</span></span>") + "</td>";
+      html += '<td class="num">' + (pv === null ? '<span class="muted">—</span>' : fmtNum(pv, 0) + "%") + "</td></tr>";
+    }
+    html += "</tbody></table></div></div>";
+  }
+
+  html += '<div class="rep-sec" style="margin-top:22px"><div class="row-between" style="border-top:1px solid var(--line);padding-top:10px"><span class="small muted">' + esc(t("rp.teacherSign")) + '</span><span style="min-width:120px;border-bottom:1px dotted var(--ink3);height:20px"></span></div></div>';
+  html += "</div>";
+  html += '<div class="rep-foot"><span>' + esc(t("rp.generated")) + "</span><span>" + esc(fmtDate(todayISO())) + "</span></div>";
+  html += "</div>";
+  return html;
+}
+
+/* ---------- share / copy / print ---------- */
+function shareOrCopy(text, title) {
+  if (navigator.share) {
+    navigator.share({ title: title || "WD Learning", text: text }).catch(function () {});
+    return;
+  }
+  copyText(text);
+}
+function copyText(text) {
+  var done = function () { toast(t("toast.copied")); };
+  var fail = function () {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand("copy");
+      ta.remove();
+      if (ok) done(); else toast(t("toast.copyFail"));
+    } catch (e) { toast(t("toast.copyFail")); }
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(fail);
+  } else fail();
+}
+</script>
+<script>
+"use strict";
+/* ================= events ================= */
+var LANG_KEY = "wd_learning_lang";
+function routeCtx() {
+  var r = currentRoute();
+  var out = { name: r[0] || "home", cls: null, col: null, sid: r[3] || null };
+  if (r[0] === "class" || r[0] === "entry" || r[0] === "report") out.cls = classById(state, r[1] === "class" || r[1] === "entry" ? r[1] : r[2]);
+  if (r[0] === "class" || r[0] === "entry") out.cls = classById(state, r[1]);
+  if (r[0] === "report") out.cls = classById(state, r[2]);
+  if (r[0] === "entry" && out.cls) out.col = columnById(out.cls, r[2]);
+  return out;
+}
+function applyDir() {
+  document.documentElement.dir = dirAttr();
+  document.documentElement.lang = lang;
+  var b = document.getElementById("langBtn");
+  if (b) { b.textContent = t("lang.switch"); b.setAttribute("aria-label", t("lang.aria")); }
+}
+function setLang(next) {
+  lang = next === "en" ? "en" : "ar";
+  try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+  applyDir();
+  render();
+}
+function pick(id) { var el = document.getElementById(id); return el ? el.value : ""; }
+
+document.addEventListener("click", function (e) {
+  var el = e.target.closest ? e.target.closest("[data-act]") : null;
+  if (!el) return;
+  var act = el.getAttribute("data-act");
+  var id = el.getAttribute("data-id");
+  var ctx = routeCtx();
+  var cls = ctx.cls;
+  switch (act) {
+    case "close-sheet": closeSheet(); break;
+    case "new-class": sheetClassForm(null); break;
+    case "create-class": {
+      var nc = newClass({ stage: pick("cfStage"), grade: pick("cfGrade"), name: pick("cfName") });
+      state.classes.push(nc); persist(true); closeSheet();
+      navigate("/class/" + nc.id + "/students"); break;
+    }
+    case "save-class": {
+      var c0 = classById(state, id); if (!c0) break;
+      c0.stage = pick("cfStage"); c0.grade = pick("cfGrade"); c0.name = pick("cfName");
+      persist(true); closeSheet(); render(); break;
+    }
+    case "save-settings":
+      state.school.name = pick("gsSchool"); state.school.year = pick("gsYear");
+      persist(true); closeSheet(); render(); break;
+    case "export-json": doExportJson(); break;
+    case "logo-change": { var lf = document.getElementById("logoFile"); if (lf) lf.click(); break; }
+    case "logo-remove": state.school.logo = ""; persist(true); refreshLogoUi(); break;
+    case "logo-restore": state.school.logo = null; persist(true); refreshLogoUi(); break;
+    case "import-json": { var fi = document.getElementById("importFile"); if (fi) fi.click(); break; }
+    case "wipe-all":
+      if (confirm(t("set.wipeConfirm"))) { state = emptyState(); persist(true); closeSheet(); navigate("/home"); toast(t("toast.wiped")); }
+      break;
+    case "open-class": navigate("/class/" + id + "/students"); break;
+    case "tab": if (cls) navigate("/class/" + cls.id + "/" + id); break;
+    case "add-student": if (cls) sheetAddStudent(cls); break;
+    case "create-student": {
+      var nm = pick("nsName").trim();
+      if (!nm) { toast(t("stu.newName")); break; }
+      cls.students.push(newStudent(nm)); persist(true); closeSheet(); render(); break;
+    }
+    case "paste-students": sheetPasteStudents(); break;
+    case "create-paste": {
+      var names = parseNames(pick("psText"));
+      if (!names.length) { toast(t("stu.noNames")); break; }
+      for (var i = 0; i < names.length; i++) cls.students.push(newStudent(names[i]));
+      persist(true); closeSheet(); render(); break;
+    }
+    case "sort-students":
+      cls.students.sort(function (a, b) { return a.name.localeCompare(b.name, isRTL() ? "ar" : "en"); });
+      persist(true); render(); break;
+    case "student-menu": if (cls) sheetStudentMenu(cls, id); break;
+    case "rename-student": if (cls) sheetRenameStudent(cls, id); break;
+    case "save-rename": {
+      var st0 = studentById(cls, id); var v = pick("rnName").trim();
+      if (st0 && v) { st0.name = v; persist(true); }
+      closeSheet(); render(); break;
+    }
+    case "move-student": {
+      var dir = parseInt(el.getAttribute("data-dir"), 10);
+      var k = -1;
+      for (var j = 0; j < cls.students.length; j++) if (cls.students[j].id === id) k = j;
+      var to = k + dir;
+      if (k >= 0 && to >= 0 && to < cls.students.length) {
+        var tmp = cls.students[k]; cls.students[k] = cls.students[to]; cls.students[to] = tmp;
+        persist(true);
+      }
+      closeSheet(); render(); break;
+    }
+    case "remove-student": {
+      if (!confirm(t("stu.removeConfirm"))) break;
+      cls.students = cls.students.filter(function (s) { return s.id !== id; });
+      if (cls.marks[id]) delete cls.marks[id];
+      persist(true); closeSheet(); render(); break;
+    }
+    case "new-column": if (cls) sheetColumnForm(cls, null); break;
+    case "create-column": {
+      var col = newColumn({ type: pick("ccType"), title: pick("ccTitle"), max: pick("ccMax"), date: pick("ccDate") });
+      if (!col.title) col.title = typeName(col.type);
+      cls.columns.push(col); persist(true); closeSheet(); render(); break;
+    }
+    case "save-column": {
+      var c1 = columnById(cls, id); if (!c1) break;
+      c1.type = pick("ccType"); c1.title = pick("ccTitle").trim() || typeName(c1.type);
+      var mx = num(pick("ccMax")); if (mx !== null && mx > 0) c1.max = mx;
+      c1.date = pick("ccDate");
+      persist(true); closeSheet(); render(); break;
+    }
+    case "delete-column": {
+      if (!confirm(t("gr.deleteColConfirm"))) break;
+      cls.columns = cls.columns.filter(function (c) { return c.id !== id; });
+      for (var sid in cls.marks) { if (cls.marks[sid] && cls.marks[sid][id] !== undefined) { delete cls.marks[sid][id]; if (!Object.keys(cls.marks[sid]).length) delete cls.marks[sid]; } }
+      persist(true); closeSheet(); render(); break;
+    }
+    case "column-menu": if (cls) sheetColumnMenu(cls, id); break;
+    case "edit-column": if (cls) sheetColumnForm(cls, id); break;
+    case "open-entry": navigate("/entry/" + cls.id + "/" + id); break;
+    case "prev-col": if (id) navigate("/entry/" + cls.id + "/" + id); break;
+    case "next-col": if (id) navigate("/entry/" + cls.id + "/" + id); break;
+    case "view-sheet": navigate("/report/class/" + cls.id); break;
+    case "open-class-report": navigate("/report/class/" + cls.id); break;
+    case "open-student-report": {
+      var sel = document.getElementById("rpStudent");
+      if (sel && sel.value) navigate("/report/student/" + cls.id + "/" + sel.value);
+      break;
+    }
+    case "export-csv": downloadText("wd-learning-" + (cls.name || "class") + "-" + todayISO() + ".csv", classCsv(cls, labels()), "text/csv"); break;
+    case "print": window.print(); break;
+    case "share-report": {
+      var txt = el.getAttribute("data-kind") === "student" ? studentShareText(cls, id, labels(), state.school.name) : classShareText(cls, labels(), state.school.name);
+      shareOrCopy(txt, "WD Learning"); break;
+    }
+    case "save-class-settings": {
+      var c2 = classById(state, id); if (!c2) break;
+      c2.name = pick("csName"); c2.stage = pick("csStage"); c2.grade = pick("csGrade");
+      for (var w = 0; w < WEIGHT_KEYS.length; w++) {
+        var wv = num(pick("csW-" + WEIGHT_KEYS[w]));
+        c2.weights[WEIGHT_KEYS[w]] = (wv === null || wv < 0) ? 0 : wv;
+      }
+      persist(true); render(); toast(t("c.saved")); break;
+    }
+    case "delete-class": {
+      if (!confirm(t("cs.deleteClassConfirm"))) break;
+      state.classes = state.classes.filter(function (c) { return c.id !== id; });
+      persist(true); navigate("/home"); break;
+    }
+    case "import-mode": {
+      var mode = el.getAttribute("data-mode");
+      var pending = window.__pendingImport;
+      if (!pending) break;
+      if (mode === "replace") { state = pending; }
+      else {
+        for (var p = 0; p < pending.classes.length; p++) {
+          var ic = pending.classes[p]; ic.id = uid("c"); state.classes.push(ic);
+        }
+        if (!state.school.name && pending.school.name) state.school = pending.school;
+      }
+      window.__pendingImport = null;
+      persist(true); closeSheet(); navigate("/home"); toast(t("toast.imported")); break;
+    }
+  }
+});
+
+/* ---------- mark typing ---------- */
+document.addEventListener("input", function (e) {
+  var el = e.target;
+  if (!el || !el.classList || !el.classList.contains("mk")) return;
+  var ctx = routeCtx();
+  if (!ctx.cls || !ctx.col) return;
+  var col = ctx.col, sid = el.getAttribute("data-sid");
+  var pm = parseMark(el.value);
+  if (pm.state === "empty") {
+    setMark(ctx.cls, sid, col.id, null);
+    el.classList.remove("filled", "bad");
+  } else if (pm.state === "ok") {
+    setMark(ctx.cls, sid, col.id, pm.value);
+    var ok = markIsValid(pm.value, col.max);
+    el.classList.add("filled");
+    el.classList.toggle("bad", !ok);
+  } else {
+    el.classList.add("bad");
+    return;
+  }
+  var v = getMark(ctx.cls, sid, col.id);
+  var span = document.getElementById("pct-" + sid);
+  if (span) {
+    var valid = v !== null && markIsValid(v, col.max);
+    var pv = valid ? pctOf(v, col.max) : null;
+    span.textContent = valid ? fmtNum(pv, 0) + "%" : "—";
+    span.className = "pct num" + (valid ? " set bandc-" + bandOf(pv).cls : "");
+  }
+  var info = document.getElementById("entryInfo");
+  if (info) info.innerHTML = entryInfoText(ctx.cls, col);
+  persist();
+});
+
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Escape" && sheetOn) { closeSheet(); return; }
+  var el = e.target;
+  if (!el || !el.classList || !el.classList.contains("mk")) return;
+  if (e.key === "Enter" || e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    var all = Array.prototype.slice.call(document.querySelectorAll(".mk"));
+    var i = all.indexOf(el);
+    var next = e.key === "ArrowUp" ? all[i - 1] : all[i + 1];
+    if (next) { next.focus(); next.select(); }
+    else el.blur();
+  }
+});
+document.addEventListener("focusin", function (e) {
+  var el = e.target;
+  if (!el || !el.classList || !el.classList.contains("mk")) return;
+  /* select straight away: a deferred select can pull focus back to the previous
+     student's field while the teacher is already typing into the next one */
+  if (document.activeElement === el) { try { el.select(); } catch (x) {} }
+});
+
+function refreshLogoUi() {
+  var bl = document.getElementById("brandLogo");
+  if (bl) bl.innerHTML = logoMarkHtml("mark-img");
+  var pv = document.getElementById("logoPrev");
+  if (pv) pv.innerHTML = logoPreviewHtml();
+}
+
+/* ---------- file inputs ---------- */
+document.addEventListener("change", function (e) {
+  var el = e.target;
+  if (el && el.id === "logoFile" && el.files && el.files[0]) {
+    resizeImageFile(el.files[0], 200, function (uri) { state.school.logo = uri; persist(true); refreshLogoUi(); });
+    return;
+  }
+  if (!el || el.id !== "importFile" || !el.files || !el.files[0]) return;
+  var file = el.files[0];
+  var reader = new FileReader();
+  reader.onload = function () {
+    var res = parseImport(reader.result);
+    if (!res.ok) { toast(t(res.errorKey)); return; }
+    window.__pendingImport = res.state;
+    var body = '<p class="small">' + esc(fill(t("imp.found"), { c: res.classes, s: res.students })) + "</p>";
+    body += '<div class="mt14 grid2"><button class="btn btn-soft" data-act="import-mode" data-mode="merge">' + esc(t("imp.merge")) + '</button><button class="btn btn-danger" data-act="import-mode" data-mode="replace">' + esc(t("imp.replace")) + "</button></div>";
+    openSheet(t("set.import"), body, "");
+  };
+  reader.onerror = function () { toast(t("toast.downloadFail")); };
+  reader.readAsText(file, "utf-8");
+});
+
+/* ---------- boot ---------- */
+function boot() {
+  state = loadState();
+  var saved = "ar";
+  try { saved = localStorage.getItem(LANG_KEY) || "ar"; } catch (e) {}
+  lang = saved === "en" ? "en" : "ar";
+  applyDir();
+  document.getElementById("menuBtn").addEventListener("click", function () { sheetSettings(); });
+  document.getElementById("backBtn").addEventListener("click", function () { if (history.length > 1) history.back(); else navigate("/home"); });
+  document.getElementById("langBtn").addEventListener("click", function () { setLang(isRTL() ? "en" : "ar"); });
+  document.getElementById("scrim").addEventListener("click", closeSheet);
+  document.getElementById("sheetClose").addEventListener("click", closeSheet);
+  window.addEventListener("hashchange", render);
+  if (!location.hash) { try { history.replaceState(null, "", "#/home"); } catch (e) { location.hash = "/home"; } }
+  render();
+}
+document.addEventListener("DOMContentLoaded", boot);
+</script>
+</body>
+</html>
